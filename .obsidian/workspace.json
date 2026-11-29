@@ -4,131 +4,34 @@
     "type": "split",
     "children": [
       {
-        "id": "b25079e9c1dcfcdb",
+        "id": "2145a936e8fa968a",
         "type": "tabs",
         "children": [
           {
-            "id": "ab4b5aede7309eb2",
+            "id": "33485d991ce23b08",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
+                "file": "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md"
               },
               "icon": "excalidraw-icon",
-              "title": "18_11_2026 proseguo integrali, primitiva"
+              "title": "Es. Tutoraggio(7° Settimana)"
             }
           },
           {
-            "id": "1cc1a0fc10f87137",
+            "id": "b91ffb5d1ed6ee48",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+                "file": "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md"
               },
               "icon": "excalidraw-icon",
-              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
-            }
-          },
-          {
-            "id": "238ae5ee360cc1d2",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/matematica/ultima parte integrazione per parti.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "ultima parte integrazione per parti"
-            }
-          },
-          {
-            "id": "14e5880d7d096d23",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
-            }
-          },
-          {
-            "id": "46ce55f12bc68bac",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
-            }
-          },
-          {
-            "id": "ae2c138f26c82816",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "18_11_2026 proseguo integrali, primitiva"
-            }
-          },
-          {
-            "id": "71cabf3cc476bcd0",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "15_10_2026 newton ed esercizio sulle montagne russe"
-            }
-          },
-          {
-            "id": "2c1dcd02cbd6b920",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Le Rotazioni 03_11_2026"
-            }
-          },
-          {
-            "id": "d17834bec7da52d3",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Equazioni differenziali ordinarie primordine"
-            }
-          },
-          {
-            "id": "db0cfc7b86a42d00",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
+              "title": "Equilibrio & Gravitazione"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -289,13 +192,15 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "d17834bec7da52d3",
+  "active": "33485d991ce23b08",
   "lastOpenFiles": [
+    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
     "img/Pasted image 20261129164936.png",
     "Appunti Z/esercitazioni/ex 13.md",
+    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
-    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
-    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
     "Appunti Z/esercitazioni/ex 12.md",
     "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
@@ -317,8 +222,6 @@
     "Appunti Z/fisica/novembre/fisica 26 11.md",
     "img/Pasted image 20261125154119.png",
     "Appunti Z/esercitazioni/Drawing 2026-11-25 14.57.48.excalidraw.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 24 11 ( integrali generalizzati).md",
-    "Appunti Emanuel/Fisica/Flusso Fluidodinamica 24_11_2026.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "img/Pasted image 20261122230907.png",
