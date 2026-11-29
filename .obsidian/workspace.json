@@ -31,7 +31,8 @@
               "title": "Equilibrio & Gravitazione"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -57,7 +58,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -98,7 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -181,21 +182,25 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "33485d991ce23b08",
+  "active": "db06e5ad137da82e",
   "lastOpenFiles": [
-    "img/Pasted image 20261129180639.png",
-    "img/Pasted image 20261129180623.png",
+    "Appunti Z/esercitazioni/ex 13.md",
+    "Appunti Z/fisica/novembre/fisica 17 11 (equilibrio).md",
+    "Appunti Z/fisica/novembre/fisica 05 11 (momento torcente e momento angolare).md",
+    "Appunti Z/fisica/novembre/fisica 19 11 (gravitazione).md",
+    "Appunti Z/fisica/novembre/fisica 03 11 (rotolamento).md",
+    "img/Pasted image 20261129164936.png",
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
     "img/Pasted image 20261129175330.png",
