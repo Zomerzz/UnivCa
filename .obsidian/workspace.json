@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298,
-    "collapsed": true
+    "width": 298
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -196,6 +195,7 @@
   "active": "33485d991ce23b08",
   "lastOpenFiles": [
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
     "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
@@ -222,7 +222,6 @@
     "Appunti Z/esercitazioni/Drawing 2026-11-25 14.57.48.excalidraw.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 24 11 ( integrali generalizzati).md",
     "Appunti Emanuel/Fisica/Flusso Fluidodinamica 24_11_2026.md",
-    "Appunti Z/fisica/settembre/fisica 29 09.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "img/Pasted image 20261122230907.png",
