@@ -4,17 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "8dd716714faaf759",
+        "id": "2145a936e8fa968a",
         "type": "tabs",
         "children": [
           {
-            "id": "dcb6e8f781375443",
+            "id": "33485d991ce23b08",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Tutoraggio(7° Settimana)"
+            }
+          },
+          {
+            "id": "b91ffb5d1ed6ee48",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equilibrio & Gravitazione"
             }
           }
         ]
@@ -43,7 +57,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -84,7 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 298
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -167,20 +181,22 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "dcb6e8f781375443",
+  "active": "33485d991ce23b08",
   "lastOpenFiles": [
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
+    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
     "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
@@ -194,6 +210,7 @@
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
     "Appunti Z/esercitazioni/ex 11.md",
+    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "Appunti Emanuel/matematica/sviluppo di taylor e mcglory.md",
     "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
     "Appunti Emanuel/matematica/Drawing 2026-11-05 08.30.09.excalidraw.md",
@@ -205,9 +222,6 @@
     "Appunti Z/esercitazioni/Drawing 2026-11-25 14.57.48.excalidraw.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 24 11 ( integrali generalizzati).md",
     "Appunti Emanuel/Fisica/Flusso Fluidodinamica 24_11_2026.md",
-    "Appunti Z/fisica/settembre/fisica 29 09.md",
-    "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md",
-    "Appunti Z/fisica/novembre/fisica 24 11.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "img/Pasted image 20261122230907.png",
