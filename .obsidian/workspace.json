@@ -128,6 +128,18 @@
             }
           },
           {
+            "id": "04211609f5b870b1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "allocazione dinamica proseguo e lista concatenata 30_11_2026"
+            }
+          },
+          {
             "id": "db0cfc7b86a42d00",
             "type": "leaf",
             "state": {
@@ -138,21 +150,9 @@
               "icon": "excalidraw-icon",
               "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
             }
-          },
-          {
-            "id": "64cefcdbd490d7ed",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 26 11 (equazioni differenziali di primo ordine)"
-            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -313,11 +313,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "682d819bad4b710d",
+  "active": "04211609f5b870b1",
   "lastOpenFiles": [
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
     "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Emanuel/Fisica/legge di gravitazione universale.md",
     "img/Pasted image 20261129194305.png",
     "img/Pasted image 20261129190950.png",
@@ -349,7 +350,6 @@
     "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
     "Appunti Z/fisica/novembre/fisica 26 11.md",
     "img/Pasted image 20261125154119.png",
-    "Appunti Z/esercitazioni/Drawing 2026-11-25 14.57.48.excalidraw.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
