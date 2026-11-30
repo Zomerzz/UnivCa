@@ -18,6 +18,18 @@
               "icon": "excalidraw-icon",
               "title": "Es. Integrali Sostituzione"
             }
+          },
+          {
+            "id": "f108bbc720cf9a41",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Integrali Immediati"
+            }
           }
         ]
       }
