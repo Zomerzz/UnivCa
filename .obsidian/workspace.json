@@ -4,59 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "4baf000aa45f1dd2",
+        "id": "76b4c3ffd5b7a411",
         "type": "tabs",
         "children": [
           {
-            "id": "6cca1f1fca9e8bed",
+            "id": "014d170160f409ca",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex 11.md"
+                "file": "Appunti Z/analisi matematica/novembre/Drawing 2026-11-30 08.41.19.excalidraw.md"
               },
               "icon": "excalidraw-icon",
-              "title": "ex 11"
-            }
-          },
-          {
-            "id": "dc5a6319fe3680ca",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/fisica/Novembre/fisica 27 11.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "fisica 27 11"
-            }
-          },
-          {
-            "id": "98a1ba40ef0a09ac",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Appunti Z/fisica/pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library)"
-            }
-          },
-          {
-            "id": "d0b1be4d980ecba0",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/fisica/Novembre/fisica 26 11 (moto armonico).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "fisica 26 11 (moto armonico)"
+              "title": "Drawing 2026-11-30 08.41.19.excalidraw"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -217,17 +180,18 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "dc5a6319fe3680ca",
+  "active": "014d170160f409ca",
   "lastOpenFiles": [
-    "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
+    "Appunti Z/analisi matematica/novembre/Drawing 2026-11-30 08.41.19.excalidraw.md",
+    "Appunti Z/esercitazioni/ex 11.md",
     "Appunti Z/fisica/Novembre/fisica 26 11 (moto armonico).md",
     "Appunti Z/fisica/pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/Novembre/fisica 27 11.md",
+    "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
     "Appunti Emanuel/Fisica/sempre moto armonico 27_11_2026.md",
     "Appunti Z/fisica/Novembre/fisica 24 11 ( fluido cinetica ).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
     "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
-    "Appunti Z/esercitazioni/ex 11.md",
     "Appunti Z/esercitazioni/ex 10.md",
     "Appunti Z/esercitazioni/ex 9.md",
     "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).md",
@@ -247,7 +211,6 @@
     "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
     "Appunti Emanuel/fondamenti programmazione/23_11_2026 array in allocazione dinamica.md",
     "Appunti Z/fisica/novembre/tutoraggio 03 11.md",
-    "Appunti Z/fisica/novembre/fisica 29 09.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "img/Pasted image 20261122230907.png",
