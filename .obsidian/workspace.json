@@ -4,31 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "76b4c3ffd5b7a411",
+        "id": "a2d0d32fd33d3809",
         "type": "tabs",
         "children": [
           {
-            "id": "014d170160f409ca",
+            "id": "877162071caa5d7f",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md"
+                "file": "Appunti Z/fisica/Novembre/Drawing 2026-12-01 08.52.02.excalidraw.md"
               },
               "icon": "excalidraw-icon",
-              "title": "analisi matematica 30 11"
-            }
-          },
-          {
-            "id": "64cefcdbd490d7ed",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 26 11 (equazioni differenziali di primo ordine)"
+              "title": "Drawing 2026-12-01 08.52.02.excalidraw"
             }
           }
         ]
@@ -98,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 414.4464874267578,
-    "collapsed": true
+    "width": 414.4464874267578
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -193,11 +180,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "014d170160f409ca",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
-    "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
+    "Appunti Z/fisica/Novembre/Drawing 2026-12-01 08.52.02.excalidraw.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
+    "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
     "img/Pasted image 20261129194305.png",
     "img/Pasted image 20261129190950.png",
     "img/Pasted image 20261129185704.png",
@@ -230,7 +218,6 @@
     "Appunti Emanuel/matematica/24_11_2026.md",
     "Appunti Z/fisica/Novembre/fisica 20 11 fluidodinamica.m4a",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
-    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
     "img/Pasted image 20261122230928.png",
     "img/Pasted image 20261122230919.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
