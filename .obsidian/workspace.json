@@ -11,12 +11,12 @@
             "id": "5cd79ff8d04d6ad4",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "excalidraw",
               "state": {
-                "file": "img/Pasted Image 20261008221059_150.png"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md"
               },
-              "icon": "lucide-image",
-              "title": "Pasted Image 20261008221059_150"
+              "icon": "excalidraw-icon",
+              "title": "Es. Integrali Per Parti"
             }
           },
           {
@@ -194,6 +194,7 @@
   },
   "active": "5cd79ff8d04d6ad4",
   "lastOpenFiles": [
+    "img/Pasted Image 20261008221059_150.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261201154412.png",
