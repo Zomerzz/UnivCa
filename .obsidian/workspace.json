@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "2145a936e8fa968a",
+        "id": "8c3c1f6000b4e79f",
         "type": "tabs",
         "children": [
           {
-            "id": "5cd79ff8d04d6ad4",
+            "id": "8d124fcbd4001408",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Per Parti"
+              "title": "Es. Integrali Sostituzione"
             }
           }
         ]
@@ -180,10 +180,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5cd79ff8d04d6ad4",
+  "active": "8d124fcbd4001408",
   "lastOpenFiles": [
-    "img/Pasted Image 20261008221059_150.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
+    "img/Pasted Image 20261008221059_150.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261201154412.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
@@ -219,7 +219,6 @@
     "Appunti Z/esercitazioni/ex 11.md",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "Appunti Emanuel/matematica/sviluppo di taylor e mcglory.md",
-    "img/Pasted image 20261125154119.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
