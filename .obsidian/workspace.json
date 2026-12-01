@@ -4,34 +4,155 @@
     "type": "split",
     "children": [
       {
-        "id": "2145a936e8fa968a",
+        "id": "b25079e9c1dcfcdb",
         "type": "tabs",
         "children": [
           {
-            "id": "5cd79ff8d04d6ad4",
+            "id": "ab4b5aede7309eb2",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md"
+                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Per Parti"
+              "title": "18_11_2026 proseguo integrali, primitiva"
             }
           },
           {
-            "id": "f108bbc720cf9a41",
+            "id": "1cc1a0fc10f87137",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Immediati"
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "238ae5ee360cc1d2",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/ultima parte integrazione per parti.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "ultima parte integrazione per parti"
+            }
+          },
+          {
+            "id": "14e5880d7d096d23",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "46ce55f12bc68bac",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "ae2c138f26c82816",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "18_11_2026 proseguo integrali, primitiva"
+            }
+          },
+          {
+            "id": "71cabf3cc476bcd0",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "15_10_2026 newton ed esercizio sulle montagne russe"
+            }
+          },
+          {
+            "id": "2c1dcd02cbd6b920",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Le Rotazioni 03_11_2026"
+            }
+          },
+          {
+            "id": "d17834bec7da52d3",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equazioni differenziali ordinarie primordine"
+            }
+          },
+          {
+            "id": "682d819bad4b710d",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "differenziali EDO-Bernoulli"
+            }
+          },
+          {
+            "id": "04211609f5b870b1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "differenziali EDO-Bernoulli"
+            }
+          },
+          {
+            "id": "db0cfc7b86a42d00",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
             }
           }
-        ]
+        ],
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -51,13 +172,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -98,7 +219,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -181,41 +302,40 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5cd79ff8d04d6ad4",
+  "active": "04211609f5b870b1",
   "lastOpenFiles": [
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "img/Pasted image 20261130162429.png",
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
     "Appunti Z/fisica/Dicembre",
-    "img/Pasted image 20261130162429.png",
-    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
+    "Appunti Emanuel/Fisica/legge di gravitazione universale.md",
     "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129185704.png",
     "img/Pasted image 20261129190950.png",
-    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "img/Pasted image 20261129185704.png",
     "img/Pasted image 20261129180639.png",
     "img/Pasted image 20261129180623.png",
     "img/Pasted image 20261129175330.png",
     "img/Pasted image 20261129164936.png",
     "Appunti Z/esercitazioni/ex 13.md",
-    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
     "Appunti Z/esercitazioni/ex 12.md",
@@ -230,6 +350,7 @@
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "Appunti Emanuel/matematica/sviluppo di taylor e mcglory.md",
     "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
+    "Appunti Emanuel/matematica/Drawing 2026-11-05 08.30.09.excalidraw.md",
     "img/Pasted image 20261125154119.png",
     "img/Pasted image 20261122230928.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
