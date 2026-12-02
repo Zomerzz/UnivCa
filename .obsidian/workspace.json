@@ -18,6 +18,18 @@
               "icon": "excalidraw-icon",
               "title": "analisi matematica 02 12"
             }
+          },
+          {
+            "id": "54bfb98db4eadf36",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "tutoring 13 10 (trinomio speciale)"
+            }
           }
         ]
       }
@@ -183,8 +195,13 @@
   },
   "active": "7006fe132c8f19d7",
   "lastOpenFiles": [
+    "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
+    "Appunti Z/analisi matematica/dicembre",
+    "img/Pasted image 20261201154412.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Z/fisica/Dicembre",
     "img/Pasted image 20261130162429.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
@@ -201,13 +218,10 @@
     "img/Pasted image 20261129164936.png",
     "Appunti Z/esercitazioni/ex 13.md",
     "Appunti Z/esercitazioni/ex 12.md",
-    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
-    "Appunti Emanuel/Fisica/sempre moto armonico 27_11_2026.md",
-    "Appunti Z/fisica/novembre/fisica 27 11.md",
-    "Appunti Z/fisica/novembre/fisica 26 11 (moto armonico).md",
-    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
+    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Z/analisi matematica/novembre/Drawing 2026-11-30 08.41.19.excalidraw.md",
     "Appunti Z/esercitazioni/ex 11.md",
     "Appunti Z/fisica/Novembre/fisica 26 11 (moto armonico).md",
     "Appunti Z/fisica/pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
@@ -219,7 +233,6 @@
     "Appunti Z/esercitazioni/ex 10.md",
     "Appunti Z/esercitazioni/ex 9.md",
     "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).md",
-    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
     "img/Pasted image 20261125154119.png",
     "Appunti Z/fisica/Novembre/fisica 20 11 fluidodinamica.m4a",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
@@ -227,7 +240,6 @@
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
     "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries",
-    "Excalidraw"
+    "Excalidraw/Libraries"
   ]
 }
