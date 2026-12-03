@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0cb7717b5e811697",
+        "id": "b25079e9c1dcfcdb",
         "type": "tabs",
         "children": [
           {
-            "id": "56c836b730fb0711",
+            "id": "ab4b5aede7309eb2",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -18,21 +18,9 @@
               "icon": "excalidraw-icon",
               "title": "fisica 03 12 ( onde 2 )"
             }
-          },
-          {
-            "id": "886cddbe9b639bf1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 03 12"
-            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -99,8 +87,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 414.4464874267578,
-    "collapsed": true
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -212,14 +199,15 @@
     "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md",
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Z/analisi matematica/dicembre",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
     "img/Pasted image 20261201154412.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
-    "Appunti Z/fisica/Dicembre",
     "img/Pasted image 20261130162429.png",
+    "Appunti Z/fisica/Dicembre/fisica 01 12.md",
+    "Appunti Z/fisica/Dicembre",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
     "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
     "Appunti Emanuel/Fisica/legge di gravitazione universale.md",
@@ -241,6 +229,7 @@
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
     "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries"
+    "Excalidraw/Libraries",
+    "Excalidraw"
   ]
 }
