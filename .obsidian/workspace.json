@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "a2d0d32fd33d3809",
+        "id": "0cb7717b5e811697",
         "type": "tabs",
         "children": [
           {
-            "id": "7006fe132c8f19d7",
+            "id": "56c836b730fb0711",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 02 12"
-            }
-          },
-          {
-            "id": "54bfb98db4eadf36",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "tutoring 13 10 (trinomio speciale)"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -193,10 +179,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "7006fe132c8f19d7",
+  "active": "56c836b730fb0711",
   "lastOpenFiles": [
-    "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
+    "Appunti Z/analisi matematica/ottobre/tutoring 13 10 (trinomio speciale).md",
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
     "Appunti Z/analisi matematica/dicembre",
