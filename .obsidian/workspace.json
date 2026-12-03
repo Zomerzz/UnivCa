@@ -164,6 +164,18 @@
             }
           },
           {
+            "id": "dadd27a5548c0634",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola"
+            }
+          },
+          {
             "id": "db0cfc7b86a42d00",
             "type": "leaf",
             "state": {
@@ -176,7 +188,7 @@
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 13
       }
     ],
     "direction": "vertical"
@@ -337,10 +349,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "d7f59215c481717c",
+  "active": "dadd27a5548c0634",
   "lastOpenFiles": [
-    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
@@ -376,7 +389,6 @@
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
     "Appunti Z/esercitazioni/ex 11.md",
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "img/Pasted image 20261125154119.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
