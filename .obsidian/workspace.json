@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0cb7717b5e811697",
+        "id": "b25079e9c1dcfcdb",
         "type": "tabs",
         "children": [
           {
-            "id": "56c836b730fb0711",
+            "id": "ab4b5aede7309eb2",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -198,21 +198,9 @@
               "icon": "excalidraw-icon",
               "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
             }
-          },
-          {
-            "id": "886cddbe9b639bf1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 03 12"
-            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -279,8 +267,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 414.4464874267578,
-    "collapsed": true
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -376,6 +363,7 @@
   },
   "active": "41b2e7ef29e5e3dd",
   "lastOpenFiles": [
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
     "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
     "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
     "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
@@ -394,14 +382,15 @@
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
     "img/Pasted image 20261201154412.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
-    "Appunti Z/fisica/Dicembre",
     "img/Pasted image 20261130162429.png",
+    "Appunti Z/fisica/Dicembre/fisica 01 12.md",
+    "Appunti Z/fisica/Dicembre",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
     "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
     "Appunti Emanuel/Fisica/legge di gravitazione universale.md",
@@ -412,13 +401,13 @@
     "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
     "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
-    "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
     "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries"
+    "Excalidraw/Libraries",
+    "Excalidraw"
   ]
 }
