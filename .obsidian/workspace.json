@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "fbcb409240775be4",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Equilibrio & Gravitazione"
-            }
-          },
-          {
             "id": "b3e55916e2e17458",
             "type": "leaf",
             "state": {
@@ -31,8 +19,7 @@
               "title": "Fluidi & FluidoDinamica"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -193,7 +180,7 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "38f4c57ea908ae9c",
+  "active": "b3e55916e2e17458",
   "lastOpenFiles": [
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
