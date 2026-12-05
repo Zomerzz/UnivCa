@@ -8,6 +8,18 @@
         "type": "tabs",
         "children": [
           {
+            "id": "357a69bc3cd093a6",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Tutoraggio (8° Settimana)"
+            }
+          },
+          {
             "id": "b3e55916e2e17458",
             "type": "leaf",
             "state": {
@@ -19,7 +31,8 @@
               "title": "Fluidi & FluidoDinamica"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,8 +195,11 @@
   },
   "active": "b3e55916e2e17458",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "img/Pasted image 20261205153700.png",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/Fisica 1/TEORIA/Rotazione.md",
     "Appunti Mike/Fisica 1/TEORIA/cdm & qdm.md",
     "Appunti Mike/Fisica 1/TEORIA/Moto Circolare Uniforme.md",
@@ -211,22 +227,18 @@
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
     "Appunti Z/fisica/Dicembre",
     "img/Pasted image 20261130162429.png",
-    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
     "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
     "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129185704.png",
     "Appunti Z/esercitazioni/ex 13.md",
-    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
     "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries",
-    "Excalidraw"
+    "Excalidraw/Libraries"
   ]
 }
