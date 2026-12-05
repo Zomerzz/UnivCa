@@ -31,7 +31,8 @@
               "title": "Fluidi & FluidoDinamica"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,10 +193,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "357a69bc3cd093a6",
+  "active": "b3e55916e2e17458",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "img/Pasted image 20261205171848.png",
     "img/Pasted image 20261205163541.png",
     "img/Pasted image 20261205161822.png",
     "img/Pasted image 20261205155938.png",
@@ -224,7 +226,6 @@
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
-    "img/Pasted Image 20261008221059_150.png",
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
     "Appunti Z/fisica/Dicembre",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
