@@ -31,7 +31,8 @@
               "title": "Fluidi & FluidoDinamica"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,10 +193,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "357a69bc3cd093a6",
+  "active": "b3e55916e2e17458",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "img/Pasted image 20261205155938.png",
     "img/Pasted image 20261205153700.png",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
@@ -230,7 +232,6 @@
     "Appunti Z/analisi matematica/novembre/analisi matematica 30 11.md",
     "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
-    "img/Pasted image 20261129194305.png",
     "Appunti Z/esercitazioni/ex 13.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
