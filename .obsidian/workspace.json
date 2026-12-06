@@ -30,8 +30,21 @@
               "icon": "excalidraw-icon",
               "title": "Es. Integrali Immediati"
             }
+          },
+          {
+            "id": "c21571710f469e0b",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/esercitazioni/ex 14.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "ex 14"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -192,10 +205,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "7f4859aa36daba4d",
+  "active": "c21571710f469e0b",
   "lastOpenFiles": [
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261206141115.png",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
