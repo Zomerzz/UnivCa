@@ -4,17 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "331ac115ee00e6ba",
+        "id": "6e943f3431f11e6c",
         "type": "tabs",
         "children": [
           {
-            "id": "7b7a8bd1627c045a",
+            "id": "9920a10abf6eebdf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Tutoraggio (8° Settimana)"
+            }
+          },
+          {
+            "id": "6ea3da8014beffbf",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Fluidi & FluidoDinamica"
             }
           }
         ]
@@ -37,7 +51,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -84,7 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298
+    "width": 353
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -178,51 +192,52 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "7b7a8bd1627c045a",
+  "active": "9920a10abf6eebdf",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
-    "Appunti Mike/Fisica 1/ESERCIZI/Es. Tutoraggio(7° Settimana).md",
-    "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129185704.png",
-    "img/Pasted image 20261129190950.png",
-    "img/Pasted image 20261129180639.png",
-    "img/Pasted image 20261129180623.png",
-    "img/Pasted image 20261129175330.png",
-    "img/Pasted image 20261129164936.png",
-    "Appunti Z/esercitazioni/ex 13.md",
-    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "img/Pasted image 20261206023940.png",
+    "img/Pasted image 20261206022111.png",
+    "img/Pasted image 20261206014329.png",
+    "img/Pasted image 20261206004609.png",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
-    "Appunti Emanuel/matematica/16_11_2026 integrali e media integrale.md",
-    "Appunti Emanuel/fondamenti programmazione/Riepilogo allocazione dinamica 27_11_2026.md",
-    "Appunti Z/esercitazioni/ex 12.md",
-    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
-    "Appunti Emanuel/Fisica/sempre moto armonico 27_11_2026.md",
-    "Appunti Z/fisica/novembre/fisica 27 11.md",
-    "Appunti Z/fisica/novembre/fisica 26 11 (moto armonico).md",
+    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
+    "img/Pasted image 20261205175054.png",
+    "img/Pasted image 20261205171848.png",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
     "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
+    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12.md",
+    "img/Pasted image 20261202221324.png",
+    "img/Pasted image 20261202185106.png",
+    "img/Pasted image 20261202154547.png",
+    "img/Pasted image 20261202154006.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
+    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
+    "Appunti Z/analisi matematica/dicembre",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12.md",
+    "Appunti Z/fisica/Dicembre",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).md",
-    "Appunti Z/esercitazioni/ex 11.md",
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
-    "Appunti Emanuel/matematica/sviluppo di taylor e mcglory.md",
-    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
-    "Appunti Emanuel/matematica/Drawing 2026-11-05 08.30.09.excalidraw.md",
-    "Appunti Emanuel/matematica/24_11_2026 Integrali generalizzati.md",
-    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
-    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
-    "Appunti Z/fisica/novembre/fisica 26 11.md",
-    "img/Pasted image 20261125154119.png",
-    "Appunti Z/esercitazioni/Drawing 2026-11-25 14.57.48.excalidraw.md",
-    "img/Pasted image 20261122230928.png",
-    "img/Pasted image 20261122230919.png",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
     "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries",
-    "Excalidraw",
-    "Appunti Z/fisica/ottobre",
-    "Appunti Z/fisica/pdf/25555160-3UW0R91222139.pdf"
+    "Excalidraw/Libraries"
   ]
 }

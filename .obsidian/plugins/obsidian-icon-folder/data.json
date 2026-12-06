@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "FasTree",
       "LiWind",
       "LiGhost",
       "LiNetwork",
-      "LiComputer",
-      "LiTriangle"
+      "LiComputer"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -42,5 +42,6 @@
   "Appunti Emanuel/Fisica": "LiTriangle",
   "Appunti Emanuel/fondamenti programmazione": "LiNetwork",
   "Appunti Emanuel/matematica": "LiEqualNot",
-  "Appunti Z/fisica/Novembre": "LiGhost"
+  "Appunti Z/fisica/Novembre": "LiGhost",
+  "Appunti Z/fisica/Dicembre": "FasTree"
 }
