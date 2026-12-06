@@ -31,7 +31,8 @@
               "title": "Fluidi & FluidoDinamica"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,10 +193,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "9920a10abf6eebdf",
+  "active": "6ea3da8014beffbf",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "img/Pasted image 20261206022111.png",
     "img/Pasted image 20261206014329.png",
     "img/Pasted image 20261206004609.png",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
@@ -227,7 +229,6 @@
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
-    "img/Pasted image 20261201154412.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12.md",
     "Appunti Z/fisica/Dicembre",
