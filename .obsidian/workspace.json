@@ -13,26 +13,13 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md"
+                "file": "Appunti Z/esercitazioni/ex 14.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Per Parti"
-            }
-          },
-          {
-            "id": "5f885fcaceee72c1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Es. Calcolo Delle Aree Mediante Integrali"
+              "title": "ex 14"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 353
+    "width": 353,
+    "collapsed": true
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -193,12 +181,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5f885fcaceee72c1",
+  "active": "85ffca60ed677bf5",
   "lastOpenFiles": [
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
     "img/Pasted image 20261207111235.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
@@ -234,6 +221,7 @@
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
