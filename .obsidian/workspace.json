@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "8cbbd73690d56712",
+        "id": "ca6ed45d79e49725",
         "type": "tabs",
         "children": [
           {
-            "id": "7f4859aa36daba4d",
+            "id": "85ffca60ed677bf5",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md"
+                "file": "Appunti Z/esercitazioni/ex 14.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Razionali Fratti"
+              "title": "ex 14"
             }
           }
         ]
@@ -180,10 +180,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "7f4859aa36daba4d",
+  "active": "85ffca60ed677bf5",
   "lastOpenFiles": [
-    "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
+    "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261206141115.png",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
