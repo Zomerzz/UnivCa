@@ -4,22 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "ca6ed45d79e49725",
+        "id": "8cbbd73690d56712",
         "type": "tabs",
         "children": [
           {
-            "id": "85ffca60ed677bf5",
+            "id": "7f4859aa36daba4d",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex 14.md"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md"
               },
               "icon": "excalidraw-icon",
-              "title": "ex 14"
+              "title": "Es. Integrali Per Parti"
+            }
+          },
+          {
+            "id": "5f885fcaceee72c1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Calcolo Delle Aree Mediante Integrali"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -45,7 +58,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -86,8 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 353,
-    "collapsed": true
+    "width": 353
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -170,9 +182,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Apri riquadro comandi": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "bases:Crea nuova Base": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -181,11 +193,13 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "85ffca60ed677bf5",
+  "active": "5f885fcaceee72c1",
   "lastOpenFiles": [
+    "img/Pasted image 20261207141904.png",
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
     "img/Pasted image 20261207111235.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
@@ -203,7 +217,6 @@
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
-    "img/Pasted image 20261205175054.png",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
@@ -221,7 +234,6 @@
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
