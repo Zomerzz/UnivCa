@@ -20,18 +20,19 @@
             }
           },
           {
-            "id": "f913001644f67b0d",
+            "id": "8a61c9fc1c923e26",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Immediati"
+              "title": "Es. Calcolo Delle Aree Mediante Integrali"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,11 +193,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5f885fcaceee72c1",
+  "active": "8a61c9fc1c923e26",
   "lastOpenFiles": [
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "img/Pasted image 20261207232447.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "img/Pasted image 20261207141904.png",
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
@@ -212,7 +214,6 @@
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "img/Pasted image 20261206023940.png",
     "img/Pasted image 20261206022111.png",
-    "img/Pasted image 20261206014329.png",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
