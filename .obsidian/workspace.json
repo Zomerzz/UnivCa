@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "1ecb1ae96791ae1a",
+        "id": "c69fd4004b11c651",
         "type": "tabs",
         "children": [
           {
-            "id": "8608768f36581d20",
+            "id": "d522e1d45df16c70",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -31,7 +31,8 @@
               "title": "Es. Polinomi Di Taylor"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -57,7 +58,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -181,9 +182,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Apri riquadro comandi": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "bases:Crea nuova Base": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -192,11 +193,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "8608768f36581d20",
+  "active": "2ec1dc9b04045ed3",
   "lastOpenFiles": [
-    "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md",
-    "Appunti Z/fisica/novembre/fisica 20 11 (meccanica dei fluidi).md",
-    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "img/Pasted image 20261208165019.png",
     "img/Pasted image 20261208164901.png",
     "img/Pasted image 20261208164304.png",
@@ -210,8 +211,8 @@
     "Appunti Z/esercitazioni/ex 15.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "img/Pasted image 20261207232447.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261207141904.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
