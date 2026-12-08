@@ -4,22 +4,47 @@
     "type": "split",
     "children": [
       {
-        "id": "c69fd4004b11c651",
+        "id": "1ecb1ae96791ae1a",
         "type": "tabs",
         "children": [
           {
-            "id": "d522e1d45df16c70",
+            "id": "8608768f36581d20",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
+                "file": "Appunti Z/esercitazioni/ex 15.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Calcolo Delle Aree Mediante Integrali"
+              "title": "ex 15"
+            }
+          },
+          {
+            "id": "5ce013e19613bf37",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/fisica/novembre/fisica 20 11 (meccanica dei fluidi).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "fisica 20 11 (meccanica dei fluidi)"
+            }
+          },
+          {
+            "id": "37bee1a5396a4e16",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "fisica 24 11 ( fluido cinetica )"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,17 +205,22 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "d522e1d45df16c70",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
+    "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md",
+    "Appunti Z/fisica/novembre/fisica 27 11.md",
+    "Appunti Z/fisica/novembre/fisica 20 11 (meccanica dei fluidi).md",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Z/fisica/novembre/tutoraggio 03 11.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "img/Pasted image 20261207232447.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261207141904.png",
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
     "img/Pasted image 20261207111235.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "img/Pasted image 20261206141115.png",
@@ -215,11 +245,6 @@
     "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
     "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
     "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12.md",
-    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
