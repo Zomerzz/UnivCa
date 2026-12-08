@@ -4,23 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8cbbd73690d56712",
+        "id": "c69fd4004b11c651",
         "type": "tabs",
         "children": [
           {
-            "id": "5f885fcaceee72c1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Es. Calcolo Delle Aree Mediante Integrali"
-            }
-          },
-          {
-            "id": "8a61c9fc1c923e26",
+            "id": "d522e1d45df16c70",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -31,8 +19,7 @@
               "title": "Es. Calcolo Delle Aree Mediante Integrali"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -193,17 +180,17 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "8a61c9fc1c923e26",
+  "active": "d522e1d45df16c70",
   "lastOpenFiles": [
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "img/Pasted image 20261207232447.png",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261207141904.png",
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
     "img/Pasted image 20261207111235.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "img/Pasted image 20261206141115.png",
