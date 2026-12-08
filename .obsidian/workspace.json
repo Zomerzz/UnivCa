@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "1ecb1ae96791ae1a",
+        "id": "c69fd4004b11c651",
         "type": "tabs",
         "children": [
           {
-            "id": "8608768f36581d20",
+            "id": "d522e1d45df16c70",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
@@ -70,7 +70,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -194,9 +194,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Apri riquadro comandi": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "bases:Crea nuova Base": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -225,8 +225,8 @@
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "img/Pasted image 20261207232447.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261207141904.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
