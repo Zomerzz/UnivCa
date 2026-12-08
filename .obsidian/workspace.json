@@ -4,43 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "1ecb1ae96791ae1a",
+        "id": "c69fd4004b11c651",
         "type": "tabs",
         "children": [
           {
-            "id": "8608768f36581d20",
+            "id": "d522e1d45df16c70",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex 15.md"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "ex 15"
+              "title": "Es. Calcolo Delle Aree Mediante Integrali"
             }
           },
           {
-            "id": "5ce013e19613bf37",
+            "id": "0803cdaa33d9771d",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/novembre/fisica 20 11 (meccanica dei fluidi).md"
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Drawing 2026-12-08 16.21.30.excalidraw.md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 20 11 (meccanica dei fluidi)"
-            }
-          },
-          {
-            "id": "37bee1a5396a4e16",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "fisica 24 11 ( fluido cinetica )"
+              "title": "Drawing 2026-12-08 16.21.30.excalidraw"
             }
           }
         ],
@@ -70,7 +58,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -194,9 +182,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Apri riquadro comandi": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "bases:Crea nuova Base": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -214,13 +202,16 @@
     "Appunti Z/fisica/novembre/tutoraggio 03 11.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Drawing 2026-12-08 16.21.30.excalidraw.md",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "img/Pasted image 20261207232447.png",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "img/Pasted image 20261207141904.png",
     "img/Pasted image 20261207111258.png",
     "img/Pasted image 20261207111245.png",
     "img/Pasted image 20261207111235.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "img/Pasted image 20261206141115.png",
@@ -245,6 +236,9 @@
     "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
     "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
     "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
