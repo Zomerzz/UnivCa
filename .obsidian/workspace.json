@@ -18,8 +18,21 @@
               "icon": "excalidraw-icon",
               "title": "Es. Polinomi Di Taylor"
             }
+          },
+          {
+            "id": "17648d0da7f54905",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Polinomio di Taylor"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,10 +193,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "056b1b6a271676c0",
+  "active": "17648d0da7f54905",
   "lastOpenFiles": [
-    "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
+    "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "Appunti Z/fisica/novembre/fisica 24 11 ( fluido cinetica ).md",
