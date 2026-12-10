@@ -20,6 +20,13 @@ P ^SeJtto31
 
 intensità del suono  ^ZNu76FKG
 
+un bimbo piange ed emette un suono di intensità 8 * 10^-6 
+A quanti db corrisponde
+
+la sua sorellina gemella si sveglia e piange anche lei con la stessa intensità, quanto vale il nuovo livello di  intensità sonora in db
+
+a) ^MO2dHLrK
+
 ## Embedded Files
 86cf58268e7b555a0cafc75e2858a23e5d0339b9: $$\begin{aligned}
 &s (x,t) = s_{m} \cos(kx-\omega t) \\
@@ -43,7 +50,25 @@ bc77ff27bcd3378f0b58fac14e47ab791df21ba8: $$\begin{aligned}
 & \Delta \phi = \frac{2\pi}{1.55}(\sqrt{D^2-d_{1}^2 }m -2,8m)\simeq \frac{2\pi}{1.55}2.33 \simeq 1.5 \cdot 2\pi \simeq 3\pi
 \end{aligned}$$
 
-69006073120d891a8fcb1a6980cfd2f4820cfbde: $$I = \frac{P(potenza)}{A(Superficie)}$$
+69006073120d891a8fcb1a6980cfd2f4820cfbde: $$\begin{aligned}
+&I = \frac{P(potenza)}{A(Superficie)} \left[ \frac{W}{m^{2}} \right] \\
+&s(x,t) = s_{m}\cos(kx-\omega t) \\
+&dK = \frac{1}{2}(d_{m})v_{s}^{2} & v_{s}=\frac{ds}{dt}= \omega s_{max}\sin(kx-\omega t) \\
+& \frac{dk}{dt} = \frac{1}{2}\rho A \frac{dx}{dt}\omega^2s^2_{m}\sin^2(kx-\omega t) & dm =\rho Adx \\
+& \frac{dk}{st }=\frac{1}{4}\rho Av\omega^2 s_{m}^2 \\
+& P = \frac{dk}{dt}+\frac{du}{dt}=\frac{2dk}{dt}=\frac{1}{2}\rho Av\omega^2s_{m^2} \\
+& T = \frac{P}{A} = \frac{1}{2}\rho v\omega^2s_{m}^2 \\
+& \text{decibel} \\
+& \beta = 10\log_{10}\left( \frac{I}{I_{0}} \right)  & I_{0}=10^{-12}\left[ \frac{W}{m^2} \right]\text{soglia di udibilità}
+\end{aligned}$$
+
+08b03d56c9dce537a1df9f9ec8af430ead33bb37: $$\begin{aligned}
+&p_{1} = 10 \log_{10}\left( \frac{I_{1}}{i_{0}} \right) = 10 \log_{10}(8\cdot 10^{-6})= \\
+&10\log_{10}(8\cdot 10^6)=10\log_{10}(\log_{10}(8)+\log_{10}(10^6) \\
+&10(6+\log_{10}8)=10\cdot 6.9 = 69db \\
+& \\
+&
+\end{aligned}$$
 
 %%
 ## Drawing
@@ -158,18 +183,32 @@ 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
 
-lmGWVcCswZTE1bAUGlpbzpooHKz0Bi1Gdmx0duyNND+0wX6u0x3t/RmmGE1wXdDRUwmTZM5uGPCdrELnJbdPWZqufXM5Gmect7IwrdpVgHDzDK96iefObYksO+DabagF21XmxV0tQjQCBFPa97bgpn6NX1+CXVltkbYml7N54+yfzVjH2f+c5HSmIL/PP2SmdJoVErbzB49Pg7IaSyXiCF+Dq1OWAeNiAesXADhewCaAZguAHaDaiLjEAeAvIHMN
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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=
+kLLxXbgABFNIbp2u0Wnrt+mw7ghLj6u94/me4P27oT/u64+HvtXwXyT5e8lcyeYIcnp94p70DKeP3anzyBp//ezJwowH0D7++M9QeHIfHiz/B+s9IfX3XH39+h+YDOfLH/t6gO5/k+efCPAoXz2R6aQBeqP2rmj1t/o+cImPXHsJhF55DHI2AoZmL/Q+1WRQ8xg9sKPGcTNqAx7zuCe0iynsXHHXCx9ALwg/IbYf0zNOmsWYGggeyzIHdTm6Rf7b
+
+5azioM9GhXHV7RSGu0dm+Bw+CiF21i+Rg3G74X49I8JY9YhO7HOE9P7iboZj/bnP/3egi5qWyuaJiTKZb4DwA9ifequzC39KmEdSo+rx0G3psZhUdEBr58+jrLE3crzwcCkIB20MwR+dTkluiTZb624O8u1wkaHXBuh4u5JMCEAfYF/rK96nejv0J05H4vBdDgQAhM1bpYMQG2jYAEgxAMQLBQJQkWEgvIBIAAw2C4A5H1wc+o9E0CaAtU6kKi4P
+
+HUdzK6hxQpizo7nj6PTXq8OAHJf/i1h3HzL1l+y5y+cuAXoryxBAkIB8uAnIz4HKZcz9MuWXdltlxvA2DXxAbV74ADe6ivouXEjL2V9n9r/GIG/UEBbGwCBuSuVgu8CV1cGr85+N4E/nv/X93j/Ou/Nf2sMYmH9dPJEtYDeCsHn84hF/bLjYKP878D+gbFqBIP/B2gvvyXHzqG8a+T/w3zXgsZG1XNRu+50b0hicdW62y1RwAWKHzG5GFD7gjN0A
+
+C9AZA5QAuCkAQFAUAMAhAAgAUAP6GMypGBIIBCIBvIIMCrcIgOpiNAfQMMILUSbqLaTuaAbZAYB6QLAEpGEtum5pkqAaXgEBmAVUA/68thAGHIlAVkCEBWAeYBogMACkh9AwoIMyJGybvQH4BTAZgFcBB1EmjM0CAHjIZAjgEIDxEfAYwFQAzAUIEYgzQCZq4yCVAPprKOwBQHoBggfka7mGgQwFaB6QL5A0qNmJoFUB6QFNz4mcDonD8BcgdQEG
+
+m9hKUx6BNgcwHmESdhqbsG1gbIHMBRUOXYu4OXigH6BZgVgHF42hhoYtkpgQIHpAI4FobqGleBGB6GTgV4GYB19FoQzGRRvSABBzgdQFuYRgVqDWEvxLuDYg+AP3gKsIQpmx6UAxs2B6UGgR+SoggoFrajQDYF/I6wHGMCz6wGgUYBsABgPRb1CvgErDxA1wPhgv+spBEG2Bhge2jk46QaCJey8iMQCWEy4hAE0gJAMKAAUxposGzBG2GwBrI0QS
+
+lDBAqcjMEkAUOGSg/o2IHnCkAygBSAbwysDt7XBdBjt4TQSwJF7Ag/kMoCDcwaOcGXBjZjt5fBdEO0hkyjwQ670BKMAhAWgaUKwGairYGkA/gCgbqbO4UIbZDEBuKgIRpUl4Cl7/45zApBsBlYJwHUwGIawEwA2IQgCIhtxJ7CxUfIBRAghcAGCFUgp5qMEwh6MoZrhBTZP5Bhg8iMoZkomQLsGmwEZonCdEUyr3YlAQHsAHt64VMIBQApMjyGQA
+
+A0GAFMAFQMHD8h4VNKEYgpADsGaAewQqFkhdgPSgZMzAK0BAecAJsHbBQHmqEe2PmBygBeIIdiA9BjRtqBpA5oTlB9wqjghAzGAFsLCSh8JAYBLGwQPaGSQr3slDIgIkOaGMAlofgCkhz9BACOAG3iaFYgtHg+AbYmQIFqra2KnIbDc3iJkBJYGAMaHqhGgewQbYJABdp6huAG5CZ4qoeqEihGgUOCYAXoRkyFghoX1AaQUQKGAoBoYHAA+QnYGY
+
+AZhj3kSgkoKJjDLAA/QjVBAAA===
 ```
 %%
