@@ -234,21 +234,9 @@
               "icon": "excalidraw-icon",
               "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
             }
-          },
-          {
-            "id": "5eb81af816d40a9a",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 10 12 ( sucessioni numeriche )"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -315,8 +303,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 352.3712615966797,
-    "collapsed": true
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -410,43 +397,53 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5eb81af816d40a9a",
+  "active": "8526e9f114c4b6ea",
   "lastOpenFiles": [
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Emanuel/matematica/Successioni numeriche.md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
     "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(6° Settimana).md",
+    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
+    "img/Pasted image 20261209180128.png",
+    "img/Pasted image 20261209173247.png",
+    "img/Pasted image 20261208183208.png",
+    "img/Pasted image 20261208180500.png",
+    "img/Pasted image 20261208180440.png",
+    "img/Pasted image 20261208180429.png",
+    "img/Pasted image 20261208175955.png",
+    "img/Pasted image 20261208175930.png",
+    "img/Pasted image 20261208175623.png",
+    "img/Pasted image 20261208175504.png",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Z/esercitazioni/ex 14.md.bak-mark",
+    "Appunti Z/esercitazioni/ex 14.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
-    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
-    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
-    "img/Pasted image 20261202221324.png",
-    "img/Pasted image 20261202185106.png",
-    "img/Pasted image 20261202154547.png",
-    "img/Pasted image 20261202154006.png",
-    "img/Pasted image 20261202153717.png",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
+    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
+    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
-    "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129190950.png",
-    "img/Pasted image 20261129185704.png",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
-    "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries"
+    "Excalidraw/Libraries/local-library.excalidrawlib"
   ]
 }
