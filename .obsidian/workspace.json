@@ -291,8 +291,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 352.3712615966797,
-    "collapsed": true
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -386,8 +385,9 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "38f4c57ea908ae9c",
+  "active": "6d5ef8c1c1d756bb",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
@@ -425,18 +425,13 @@
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
     "Appunti Z/fisica/Dicembre/fisica 03 12.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
-    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
-    "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129190950.png",
-    "img/Pasted image 20261129185704.png",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
-    "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries"
+    "Excalidraw/Libraries/local-library.excalidrawlib"
   ]
 }
