@@ -30,9 +30,21 @@
               "icon": "excalidraw-icon",
               "title": "fisica 10 12"
             }
+          },
+          {
+            "id": "5eb81af816d40a9a",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "analisi matematica 10 12 ( sucessioni numeriche )"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -99,7 +111,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 352.3712615966797,
+    "collapsed": true
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -193,13 +206,13 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "53352a2f09f67805",
+  "active": "5eb81af816d40a9a",
   "lastOpenFiles": [
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
     "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
@@ -222,7 +235,6 @@
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
     "img/Pasted image 20261202221324.png",
     "img/Pasted image 20261202185106.png",
     "img/Pasted image 20261202154547.png",
@@ -232,11 +244,15 @@
     "img/Pasted image 20261201154412.png",
     "img/Pasted image 20261130162429.png",
     "Appunti Z/fisica/Dicembre",
+    "img/Pasted image 20261129194305.png",
+    "img/Pasted image 20261129190950.png",
+    "img/Pasted image 20261129185704.png",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
-    "Excalidraw/Libraries/local-library.excalidrawlib"
+    "Excalidraw/Libraries/local-library.excalidrawlib",
+    "Excalidraw/Libraries"
   ]
 }
