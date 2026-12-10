@@ -291,7 +291,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 352.3712615966797,
+    "collapsed": true
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -427,11 +428,15 @@
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
+    "img/Pasted image 20261129194305.png",
+    "img/Pasted image 20261129190950.png",
+    "img/Pasted image 20261129185704.png",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
-    "Excalidraw/Libraries/local-library.excalidrawlib"
+    "Excalidraw/Libraries/local-library.excalidrawlib",
+    "Excalidraw/Libraries"
   ]
 }
