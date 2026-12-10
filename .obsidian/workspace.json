@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "882df6bfc9bc7c76",
+        "id": "500052dcf9d33e0f",
         "type": "tabs",
         "children": [
           {
-            "id": "e076f831f89d115d",
+            "id": "1de0a3d898611bcb",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md"
+                "file": "Appunti Z/esercitazioni/ex 15.md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 04 12 (sonore)"
+              "title": "ex 15"
             }
           }
         ]
@@ -180,8 +180,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "e076f831f89d115d",
+  "active": "1de0a3d898611bcb",
   "lastOpenFiles": [
+    "img/Pasted image 20261209180128.png",
+    "img/Pasted image 20261209173247.png",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
     "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
@@ -191,42 +193,41 @@
     "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
     "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
     "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
     "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
+    "img/Pasted image 20261208183208.png",
+    "img/Pasted image 20261208180500.png",
+    "img/Pasted image 20261208180440.png",
+    "img/Pasted image 20261208180429.png",
+    "img/Pasted image 20261208175955.png",
+    "img/Pasted image 20261208175930.png",
+    "img/Pasted image 20261208175623.png",
+    "img/Pasted image 20261208175504.png",
+    "img/Pasted image 20261208175327.png",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Z/esercitazioni/ex 14.md.bak-mark",
+    "Appunti Z/esercitazioni/ex 14.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
-    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
     "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
     "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12.md",
-    "img/Pasted image 20261202221324.png",
-    "img/Pasted image 20261202185106.png",
-    "img/Pasted image 20261202154547.png",
-    "img/Pasted image 20261202154006.png",
-    "img/Pasted image 20261202153717.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Razionali Fratti.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "Appunti Z/analisi matematica/dicembre",
-    "img/Pasted image 20261201154412.png",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Per Parti.md",
-    "img/Pasted image 20261130162429.png",
-    "Appunti Z/fisica/Dicembre/fisica 01 12.md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Z/fisica/Dicembre",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Sostituzione.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Emanuel/fondamenti programmazione/allocazione dinamica proseguo e lista concatenata 30_11_2026.md",
-    "img/Pasted image 20261129194305.png",
-    "img/Pasted image 20261129190950.png",
-    "img/Pasted image 20261129185704.png",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/novembre",
     "Appunti Mike/Analisi 1/Untitled.base",
-    "Excalidraw/Libraries/local-library.excalidrawlib",
-    "Excalidraw/Libraries",
-    "Excalidraw"
+    "Excalidraw/Libraries/local-library.excalidrawlib"
   ]
 }
