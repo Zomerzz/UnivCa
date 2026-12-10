@@ -70,6 +70,25 @@ bc77ff27bcd3378f0b58fac14e47ab791df21ba8: $$\begin{aligned}
 &
 \end{aligned}$$
 
+5631db3598375768807ad287f71f75187d334bcb: $$\begin{aligned}
+& \text{se abbiamo due suoni, aggiugniamo il logaritmo di quante volte abbiamo il suono}
+\end{aligned}$$
+
+dcd5b0f67c979fa14e066c49780dcf8c4880aad2: $$\begin{aligned}
+& \text{BATTIMENTI} \\
+& s_{tot} = s_{1}+s_{2} \\
+& s_{1} = s_{m}(k_{1}x-\omega t) \\
+& s_{2}=sm_{m}(k_{2}x-\omega t) & \omega  \not{} \omega_{2} \\
+& \text{scegliamo x =0} \\
+& s_{1} = s_{m}\cos(\omega t) \\
+& s_{2} = s_{m}\cos(\omega_{2}t) \\
+& s_{tot}(t) = s_{1}(t) + s_{2}(t)=s_{m}(\cos(\omega t)+\cos(\omega_{2}t)) \\
+& s_{tot}(t)=2s_{m}\cos\left( \frac{\omega_{1}-\omega_{2}}{2}t \right)\cos\left( \frac{\omega_{1}-\omega_{2}}{2}t \right) \\
+& \omega_{1}\simeq \omega_{2} \ \ \ \frac{\omega_{1}+\omega_{2}}{2}=\omega\text{(mdeai delle frequenze)} \\
+& \frac{\omega_{1}-\omega_{2}}{2} =\omega' = \text{differenza} \\
+& s(t) = 2s_{m}\cos(\omega't)\cos(\omega t)
+\end{aligned}$$
+
 %%
 ## Drawing
 ```compressed-json
@@ -199,16 +218,26 @@ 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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-AZhj3kSgkoKJjDLAA/QjVBAAA===
+49OEYXJbrOiYRpbpOQNuX4xQj1q2HMA7YTJD5+GLkAhdhaTj2EWW/Ycq5DhOodOGzWTTmDaOh8Th6H4ICCNuGThkCAmFyW8/lWEOI6TqU7GWarsAAbw+gGshaQrdt540seSJkA0Qbjp6G0IVYfZbThx4eVanhSlgADkxCDIiOAgEEwCPhlCEGGNh/8M2HnwYYXpYRhP4XvBxhEYZ05X+MNuKG1BSIA0ED0klKii2urQVcAi8tUOABYoPmG5DCg+4
+
+EZrQAL0BkDlAC4KQBAUBQAwCEACABQA/oYzKkYEggEBxG8ggwKtwiA6mI0B9AwwgtRJuotpO68RtkPxHpALESkYS26bmmQ8RpeOJECRVQD/ry29EYcgKRWQBJGCR5gGiAwALoTTCDMiRsm5qRYkZpECRwoGSqSAzNAgB4yGQI4BCA8RCZEaRUAFpEWRaoM0AmauMglQD6ayjsDyRfEeZH5Gu5n5HqRAUekC+QLwaAb+RikekBTcnAUL6iRzkVpHm
+
+EKXtnalMIUaZEuRSkenYp2TkWFH6ARUOXYu4OXtxGhRMUYJHF42hhoYtk0UWZHpAI4FobqGleBGB6GGUUlECR19FoQzGRRvSClRmUclFuYEUVqDWEvxLuDYg+AP3gKsIQpmx6UAxs2B6UfkR+SoggoFrajQIPJMAkKWkp8D4YD0H5FGAbAAYD0W9Qr4BKw8QNcA7RsVLVFZR4Ue2jk4PUaCIKBJAJYTLi9ETSBPRfQEV7peZDiQAbYbAGsgNRKUM
+
+ECpyj0WxH+BJQD+jYgecKQDKAFIBvDKwO3vDF0GO3hNBLAkXsCD+QygINzBo0MbDGNmO3njF0Q7SGTKoxDrmpEowCEBaBpQOkZqKtgaQD+BuRGIDvR8EUkbioCEaVJeApe/+OcwKQukZWB9ADMbqahyPMTAB8xCACzG3EnsJdHJeFMXABUxVIKeZXRAsejKGaNUU2T+QYYPIjKGZKJkCAxpsBGaJwnRFMq92JQEB5UR7euFTCAUAKTL6xkAANC0R
+
+TABUDBwRseFR2xGIKQAAxmgEDHOxl0XYD0oGTMwCtAQHnAC/R/0UB6exHtj5gcoAXhTHYgR0Y0bagaQFHE5QfcKo4IQMxgBbCwNsfCQGASxsEBJxkkK97JQyICJBRxjADHH4Aksc/QQAjgBt7hxWILR4PgG2JkCBaq2tipyGw3N4iZASWBgBhxXsX5HsEG2CQAXagcbgBuQmeB7Fex5sX5FDgmALnEZMhYCHF9QGkFEChg3EaGBwAPkJ2BmA3cY9
+
+5EoJKCiYwywAP0I1QQAA
 ```
 %%
