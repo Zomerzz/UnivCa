@@ -4,47 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "882df6bfc9bc7c76",
+        "id": "5693fedf38d100e2",
         "type": "tabs",
         "children": [
           {
-            "id": "e076f831f89d115d",
+            "id": "5ef532259fc4a9cb",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 04 12 (sonore)"
-            }
-          },
-          {
-            "id": "53352a2f09f67805",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 10 12.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "fisica 10 12"
-            }
-          },
-          {
-            "id": "5eb81af816d40a9a",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 10 12 ( sucessioni numeriche )"
+              "title": "fisica 11 12 (termodinamica)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -206,8 +181,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "5eb81af816d40a9a",
+  "active": "5ef532259fc4a9cb",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
     "Appunti Emanuel/matematica/Successioni numeriche.md",
@@ -227,7 +204,6 @@
     "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
@@ -245,7 +221,6 @@
     "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
     "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
     "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
