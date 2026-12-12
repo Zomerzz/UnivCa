@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "500052dcf9d33e0f",
+        "id": "67a1e6e5b7ba4a39",
         "type": "tabs",
         "children": [
           {
-            "id": "1de0a3d898611bcb",
+            "id": "3cd7c3aa71033d7a",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex 15.md"
+                "file": "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md"
               },
               "icon": "excalidraw-icon",
-              "title": "ex 15"
+              "title": "Oscillazioni & Moto Armonico"
             }
           }
         ]
@@ -45,7 +45,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 305
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -169,28 +169,31 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "1de0a3d898611bcb",
+  "active": "3cd7c3aa71033d7a",
   "lastOpenFiles": [
+    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Momento Torcente & Forza Angolare.md",
+    "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Momento d'inerzia.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Emanuel/matematica/Successioni numeriche.md",
     "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
     "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Z/esercitazioni/ex 15.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
@@ -213,12 +216,9 @@
     "img/Pasted image 20261208175930.png",
     "img/Pasted image 20261208175623.png",
     "img/Pasted image 20261208175504.png",
-    "Appunti Z/esercitazioni/ex 15.md",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
