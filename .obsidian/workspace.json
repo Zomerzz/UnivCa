@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "67a1e6e5b7ba4a39",
+        "id": "144124f5a43776b0",
         "type": "tabs",
         "children": [
           {
-            "id": "3cd7c3aa71033d7a",
+            "id": "1814408162e9ae3b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Oscillazioni & Moto Armonico"
+              "title": "fisica 11 12 (termodinamica)"
             }
           }
         ]
@@ -180,11 +180,14 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "3cd7c3aa71033d7a",
+  "active": "1814408162e9ae3b",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
+    "Appunti Z/esercitazioni/ex 14.md",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Momento Torcente & Forza Angolare.md",
     "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Momento d'inerzia.md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
@@ -193,7 +196,6 @@
     "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Emanuel/Fisica/Calore termodinamica.md",
-    "Appunti Z/esercitazioni/ex 15.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
@@ -217,8 +219,6 @@
     "img/Pasted image 20261208175623.png",
     "img/Pasted image 20261208175504.png",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
-    "Appunti Z/esercitazioni/ex 14.md",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
