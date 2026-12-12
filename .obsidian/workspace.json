@@ -4,22 +4,263 @@
     "type": "split",
     "children": [
       {
-        "id": "67a1e6e5b7ba4a39",
+        "id": "b25079e9c1dcfcdb",
         "type": "tabs",
         "children": [
           {
-            "id": "3cd7c3aa71033d7a",
+            "id": "ab4b5aede7309eb2",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md"
+                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Oscillazioni & Moto Armonico"
+              "title": "18_11_2026 proseguo integrali, primitiva"
+            }
+          },
+          {
+            "id": "1cc1a0fc10f87137",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "238ae5ee360cc1d2",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/ultima parte integrazione per parti.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "ultima parte integrazione per parti"
+            }
+          },
+          {
+            "id": "14e5880d7d096d23",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "46ce55f12bc68bac",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "23_11_2026 Integrali delle funzioni razionali fratte"
+            }
+          },
+          {
+            "id": "ae2c138f26c82816",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "18_11_2026 proseguo integrali, primitiva"
+            }
+          },
+          {
+            "id": "71cabf3cc476bcd0",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "15_10_2026 newton ed esercizio sulle montagne russe"
+            }
+          },
+          {
+            "id": "2c1dcd02cbd6b920",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Le Rotazioni 03_11_2026"
+            }
+          },
+          {
+            "id": "d17834bec7da52d3",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equazioni differenziali ordinarie primordine"
+            }
+          },
+          {
+            "id": "682d819bad4b710d",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "differenziali EDO-Bernoulli"
+            }
+          },
+          {
+            "id": "04211609f5b870b1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "differenziali EDO-Bernoulli"
+            }
+          },
+          {
+            "id": "6b507368f6b35469",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equazioni differenziali lineari di ordine n a coefficenti costanti"
+            }
+          },
+          {
+            "id": "d7f59215c481717c",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Esempio per il compito, forse liste e file"
+            }
+          },
+          {
+            "id": "dadd27a5548c0634",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "variabili e tipi Ram 05-10-2026"
+            }
+          },
+          {
+            "id": "41b2e7ef29e5e3dd",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "scanf 07-10-06"
+            }
+          },
+          {
+            "id": "247abe2deda5559f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-10 08.46.39.excalidraw"
+            }
+          },
+          {
+            "id": "6d5ef8c1c1d756bb",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/il suono onde sonore etc.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "il suono onde sonore etc"
+            }
+          },
+          {
+            "id": "8526e9f114c4b6ea",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "variabili e tipi Ram 05-10-2026"
+            }
+          },
+          {
+            "id": "76c6e38b52be63d8",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/Fisica/Calore termodinamica.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Calore termodinamica"
+            }
+          },
+          {
+            "id": "c60da7275c223bc2",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "FILE non farà parte del 1o appello d'esame+approfondimenti"
+            }
+          },
+          {
+            "id": "db0cfc7b86a42d00",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "analisi matematica 18 11 (primitive, sostituzione e per parti)"
             }
           }
-        ]
+        ],
+        "currentTab": 19
       }
     ],
     "direction": "vertical"
@@ -45,7 +286,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -86,7 +327,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 305
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -169,43 +410,33 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "3cd7c3aa71033d7a",
+  "active": "c60da7275c223bc2",
   "lastOpenFiles": [
     "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
-    "Appunti Emanuel/matematica/Successioni numeriche.md",
-    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
-    "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Emanuel/Fisica/Calore termodinamica.md",
-    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/matematica/Successioni numeriche.md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
+    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
+    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
+    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
-    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
-    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
-    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
-    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
-    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
-    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
-    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
-    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
-    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
     "img/Pasted image 20261208183208.png",
     "img/Pasted image 20261208180500.png",
     "img/Pasted image 20261208180440.png",
@@ -214,12 +445,22 @@
     "img/Pasted image 20261208175930.png",
     "img/Pasted image 20261208175623.png",
     "img/Pasted image 20261208175504.png",
+    "Appunti Z/esercitazioni/ex 15.md",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Generalizzati.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Calcolo Delle Aree Mediante Integrali.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
+    "Appunti Emanuel/fondamenti programmazione/la stronzarte di val.md",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
