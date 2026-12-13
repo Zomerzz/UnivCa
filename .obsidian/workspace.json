@@ -30,8 +30,21 @@
               "icon": "excalidraw-icon",
               "title": "Oscillazioni & Moto Armonico"
             }
+          },
+          {
+            "id": "a6fc8bad0a7e3010",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Urti Anelastici & Elastici"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -192,10 +205,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "131bdd2293015be7",
+  "active": "a6fc8bad0a7e3010",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
+    "img/Pasted image 20261213164643.png",
     "img/Pasted image 20261213160436.png",
     "img/Pasted image 20261213150619.png",
     "img/Pasted image 20261213144927.png",
@@ -227,7 +241,6 @@
     "img/Pasted image 20261208180500.png",
     "img/Pasted image 20261208180440.png",
     "img/Pasted image 20261208180429.png",
-    "img/Pasted image 20261208175955.png",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/analisi matematica/dicembre",
