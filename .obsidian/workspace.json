@@ -18,6 +18,18 @@
               "icon": "excalidraw-icon",
               "title": "Equazioni Differenziali"
             }
+          },
+          {
+            "id": "66d4ca57633f351b",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Integrali Immediati"
+            }
           }
         ]
       }
@@ -182,9 +194,9 @@
   },
   "active": "578ccfb2eeac088e",
   "lastOpenFiles": [
-    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "img/Pasted image 20261214175242.png",
     "img/Pasted image 20261214174329.png",
     "Appunti Mike/Analisi 1/TEORIA/Teoremi.md",
