@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "5595bc694662fd7b",
+        "id": "39d35994e92c6a80",
         "type": "tabs",
         "children": [
           {
-            "id": "578ccfb2eeac088e",
+            "id": "b6becb1254204158",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
+              "title": "fisica 15 12 (la teoria cinetica del gas)"
             }
           }
         ]
@@ -39,13 +39,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 305
+    "width": 486.61106872558594,
+    "collapsed": true
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -169,64 +170,59 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "578ccfb2eeac088e",
+  "active": "b6becb1254204158",
   "lastOpenFiles": [
+    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
+    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
+    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
+    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
+    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
+    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
+    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
+    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "img/Pasted image 20261214175242.png",
     "img/Pasted image 20261214174329.png",
     "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Mike/Analisi 1/TEORIA/Teoremi.md",
-    "Appunti Mike/Analisi 1/TEORIA/Definizioni.md",
-    "Appunti Mike/Analisi 1/TEORIA/Dimostrazioni.md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
-    "Excalidraw/Libraries/local-library.sync-conflict-20261212-182750-WA6PAZY.excalidrawlib",
-    "Appunti Z/fondamenti di programmazione/fondamenti di programmazione 05 10 (tipi di dato).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fondamenti di programmazione/fondamentali di programmazione 28 09 (presentazione del corso).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/settembre/fisica 29 09.sync-conflict-20261212-182752-SVWW4ZQ.md",
-    "Appunti Z/fisica/ottobre/fisica 20 10 (forze conservative).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 09 10 (leggi di Newton).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 08 10 (moto circolare uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/FIsica 01 10 (moto rettilineo uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.sync-conflict-20261212-182736-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).sync-conflict-20261212-182738-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).sync-conflict-20261212-182735-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).sync-conflict-20261212-182750-SVWW4ZQ.md",
-    "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 9.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 7 (energia e molla).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 6 (teorema di Rolle).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/Pasted image 20261213173848.png",
     "img/Pasted image 20261213164643.png",
     "img/Pasted image 20261213160436.png",
     "img/Pasted image 20261213150619.png",
     "img/Pasted image 20261213144927.png",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Emanuel/matematica/Successioni numeriche.md",
+    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
+    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali di ordine n.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "img/Pasted image 20261208183208.png",
-    "img/Pasted image 20261208180500.png",
+    "Appunti Z/esercitazioni/ex 15.md",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/analisi matematica/dicembre",
     "Appunti Z/fisica/Dicembre",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
-    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
-    "Appunti Z/fisica/settembre",
-    "Appunti Z/fisica/novembre"
+    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html"
   ]
 }
