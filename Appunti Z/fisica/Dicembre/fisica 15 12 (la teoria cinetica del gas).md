@@ -80,6 +80,8 @@ equazione di stato dei gas perfetti ^ITKrAcyN
 
 l ^piKnsl5z
 
+predizione teoria cinetica ^k7p3PNKN
+
 ## Embedded Files
 ad3f89ec605f1427fa0d1656d99fdde26b1ff34e: $$\begin{aligned}
 &P_{t} = \frac{Q}{T} = k\frac{A}{l} \Delta T & \Delta T = T_{1}-T_{2}
@@ -128,7 +130,22 @@ ba6a1ebab335e553ca3c98fd6b3a85b40fd04894: $$\begin{aligned}
 & \text{Quindi cambia la qdm e perciò sulla molecola agisce una forza} \\
 & \text{La stessa forza, con segno opposto agisce sulla parete per via della 3a legge di Newton} \\
 & \Delta p_{x} =p_{xf}-p_{xi} = - mv_{x} - mv_{x} = -2mv_{x} \\
-& F_{x} = \frac{\Delta p_{x}}{\Delta t}
+& F_{x} = \frac{\Delta p_{x}}{\Delta t} \\
+& \text{tempo tra due urti, necessario per andare avanti indietro nel contenitore} \\
+& \Delta t = \frac{2l}{v_{x}} \\
+& f_{x}=\frac{-2mv_{x}}{\frac{2l}{v_{x}}} = -\frac{mv_{x}^2}{l} \ \ \ \text{forza che agisce sulla molecola, sarebbe il contrario se agisse sul muro} \\
+& \text{Pressione esercitata sulla parete in x:} \\
+& P = -\frac{F_{x}}{A}= \frac{mv^{2}_{x}}{l^{3}}=\frac{mv_{x}^2}{V} \\
+& \text{se ci sono N molecole divers, tutte di massa m} \\
+& p=\frac{m}{V}\cdot (v_{x_{1}}^2+v_{x_{2}}^2\dots+v_{xn}^2) \\
+& v_{qm}^2 = \frac{v_{x_{1}}^2+v_{x_{2}}^2\dots+v_{xn}^2}{N} & v_{qm} = \text{velocità quadratica media} \\
+& p = \frac{m}{V} N v_{qm,x}^2 \\
+& v_{qm}^2 =(v_{x_{1}}^2+v_{y_{1}}^2+v_{z_{1}}^2) = 3v_{qmx}^3  & \text{valido solo in equlibrio, se ci si sposta solo in una direzione non vale}\\
+& p = \frac{mNv_{qm}^2}{3V} \\
+& pV = \frac{mv_{qm}^2N}{3}  \\
+& \frac{mv_{qm}^2}{3} = K_{B}T  & v_{qm} = \sqrt{ \frac{3K_{B}T}{m} } \\
+& \text{energia cinetica media delle molecole:} \\
+& \frac{1}{2}mv_{qm}^2 = \frac{3}{2}K_{B}T
 \end{aligned}$$
 
 %%
@@ -566,22 +583,32 @@ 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
 
-HNDT6WKa6TTzBeztg7gve/RQvWdayvfQ6gvQ9wvvUpBN7aA7atJ97QkI57yjaUA7vVil5tk969GtlSUSZNQXHf9UgEPIoR7WK1UiUh6tPJt7YvTt6GKRVS2yUl63wjj6iOHF7dvYMbF7UT7sfaQYtvVOj4vcfK76XUrudmHS6LVfLmlduSw3RqSgpGyNesBKBpcqfQlOR0QduAFNfnBep76FsdJiNwJ9uCU48MISqiMeC4FIGFpvGQrI7FYDy6+K
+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
 
-uiDPbICsyZLKdpdLK23Yf13OREzPOWEaxUXEy4jRa9+BDfFF1F4LT1lYIJkOnBXtZ3JufF3JznTx5whdUtIhWu7eXGZapADbyEhRo9zDREgv4G5BoYnSBlgMqgEAHSBNAJ0yEACDk8AHDZfgDjFlgNH6yeIsBqZYkAcYmboqIC1yqBjULo4J1z0APQMGsowMjRe2zZ2YRzdBkLzx8ILzQgMwBTsPoA3sIThRTIwBm8IwAXoA6kCwPQAeYpgBBBgo
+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
 
-MyuNlha/ebhxQBlge/QiK4AN37OsrqSJ/cSL4cO/YwOcdgWQEUxUAKP7qReX7JBlUANNKyAnsEDgq/bTg3sHSAZABlgICIzzF2W3hpwNthYwIFEMsEDgyuN2yggABBRUtoAFhRX752Rv6QmJbh9AJSJTsB1V37KgALBlvFCAAAAnt7C/gev0G8vf3RAccBiAJQYt4X9kdC1f3Pso9kgM4eaWgHQiRJbbClYVEUf4J7B2gXbDkxLHCqAdnAUc0AM7
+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
 
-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
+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
 
-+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
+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
 
-S0Z86eo3BqAB3B/QBFIBZ2bB0mLOEU4PnBgAhYgGABc4acAXBpt0hLIYLHB34O3B/4PcRCHH2SdQCxgb4OvB94OghnECtkD1UtdSEPIMFEN2UpHJYhv4OZAU3G7vfEPQhzIDVcNxEkht4Mg4e+Ip9SEqUh94MglYij0XekMg4AojNBpENQhqkOZABYMh6+RayIFkOZAJmmMS9GWbqx+rf6iaYCh/QCW1FrBnZZcAch7EPUhyRCm4w0CwEXbmYgcU
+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
 
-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
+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
 
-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
+g2Qhfmt2STGXjF257gx78fYeF6q1knyoEkdtj9lcGe3Ndi62VE5bkwmAWyRLemdJqAI1M0Als3d5LTIuyVi2fcNWmSF+Kw3xFcvQwhhmES40GGitAmwYxxrUV0LtVKDfDNZm9gvYsNHr0SHHoeuvqbd4sACNWluCZFCHbdBCq213brWdD+SV1rkvoNEwDT1w7sTJ/YwyMv1L8+HBuBmyXVwwXvue1lzt+VAvG2CPNTni2wTpgbrqOt/+uNxEAD68
 
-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
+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
 ```
 %%
