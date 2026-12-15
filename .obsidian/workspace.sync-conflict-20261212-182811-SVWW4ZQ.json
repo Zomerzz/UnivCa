@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "b9c29c689b528b71",
+    "type": "split",
+    "children": [
+      {
+        "id": "0a4a93a6d945ed1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0c8888d78d3daa4",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nuova scheda"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f90a925bddf11987",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a0740bb57972b90",
+        "type": "tabs",
+        "dimension": 58.94346617238183,
+        "children": [
+          {
+            "id": "38f4c57ea908ae9c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora file"
+            }
+          },
+          {
+            "id": "fd6ba17a0989dc5c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          }
+        ]
+      },
+      {
+        "id": "deeb9aa6cd61bfb9",
+        "type": "tabs",
+        "dimension": 41.05653382761816,
+        "children": [
+          {
+            "id": "63b486af163b355e",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 352.3712615966797,
+    "collapsed": true
+  },
+  "right": {
+    "id": "1338e7bce472a31c",
+    "type": "split",
+    "children": [
+      {
+        "id": "36e1b3e7bd833c93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a68f68b7b397515",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "analisi matematica/analisi 30 09.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti"
+            }
+          },
+          {
+            "id": "4c470b95bf132a9e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "analisi matematica/analisi 30 09.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Struttura"
+            }
+          },
+          {
+            "id": "c74e35042fa5e00f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "970f1414292fceed",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tutte le proprietà"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "handwriting-latex:Handwriting to LaTeX": false,
+      "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
+      "omnisearch:Omnisearch": false,
+      "bases:Crea nuova Base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "group-tabs:Recent tab groups": false
+    }
+  },
+  "active": "a0c8888d78d3daa4",
+  "lastOpenFiles": [
+    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
+    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
+    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
+    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
+    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
+    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
+    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
+    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
+    "Appunti Emanuel/fondamenti programmazione/FILE non farà parte del 1o appello d'esame+approfondimenti.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Emanuel/matematica/Successioni numeriche.md",
+    "img/Pasted image 20261209180128.png",
+    "img/Pasted image 20261209173247.png",
+    "img/Pasted image 20261208183208.png",
+    "img/Pasted image 20261208180500.png",
+    "img/Pasted image 20261208180440.png",
+    "img/Pasted image 20261208180429.png",
+    "img/Pasted image 20261208175955.png",
+    "img/Pasted image 20261208175930.png",
+    "img/Pasted image 20261208175623.png",
+    "img/Pasted image 20261208175504.png",
+    "Appunti Z/esercitazioni/ex 15.md",
+    "Appunti Z/esercitazioni/ex 14.md.bak-mark",
+    "Appunti Z/esercitazioni/ex 14.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
+    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Polinomi Di Taylor.md",
+    "Appunti Z/analisi matematica/dicembre",
+    "Appunti Z/fisica/Dicembre",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
+    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
+    "Appunti Z/fisica/settembre",
+    "Appunti Z/fisica/novembre",
+    "Appunti Mike/Analisi 1/Untitled.base",
+    "Excalidraw/Libraries/local-library.excalidrawlib"
+  ]
+}
