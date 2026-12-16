@@ -4,31 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "5595bc694662fd7b",
+        "id": "144124f5a43776b0",
         "type": "tabs",
         "children": [
           {
-            "id": "578ccfb2eeac088e",
+            "id": "1814408162e9ae3b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
-            }
-          },
-          {
-            "id": "66d4ca57633f351b",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Es. Integrali Immediati"
+              "title": "fisica 11 12 (termodinamica)"
             }
           }
         ]
@@ -51,13 +39,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -181,9 +169,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
+      "command-palette:Apri riquadro comandi": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
+      "bases:Crea nuova Base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -192,28 +180,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "578ccfb2eeac088e",
+  "active": "1814408162e9ae3b",
   "lastOpenFiles": [
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
-    "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
-    "img/Pasted image 20261214175242.png",
-    "img/Pasted image 20261214174329.png",
-    "Appunti Mike/Analisi 1/TEORIA/Teoremi.md",
-    "Appunti Mike/Analisi 1/TEORIA/Definizioni.md",
-    "Appunti Mike/Analisi 1/TEORIA/Dimostrazioni.md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
-    "Excalidraw/Libraries/local-library.sync-conflict-20261212-182750-WA6PAZY.excalidrawlib",
-    "Appunti Z/fondamenti di programmazione/fondamenti di programmazione 05 10 (tipi di dato).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fondamenti di programmazione/fondamentali di programmazione 28 09 (presentazione del corso).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/settembre/fisica 29 09.sync-conflict-20261212-182752-SVWW4ZQ.md",
-    "Appunti Z/fisica/ottobre/fisica 20 10 (forze conservative).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 09 10 (leggi di Newton).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 08 10 (moto circolare uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/fisica/ottobre/FIsica 01 10 (moto rettilineo uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.sync-conflict-20261212-182736-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).sync-conflict-20261212-182738-SVWW4ZQ.md",
@@ -223,15 +193,32 @@
     "Appunti Z/esercitazioni/ex 9.sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 7 (energia e molla).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 6 (teorema di Rolle).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 5 (teorema di Rolle).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 4 (teorema di Lagrange).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 3 (teorema di Fermat).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 2 (centro di massa del cubo).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 15.sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 14.sync-conflict-20261212-182751-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
-    "img/Pasted image 20261213173848.png",
-    "img/Pasted image 20261213164643.png",
-    "img/Pasted image 20261213160436.png",
-    "img/Pasted image 20261213150619.png",
-    "img/Pasted image 20261213144927.png",
+    "Appunti Z/esercitazioni/ex 13.sync-conflict-20261212-182751-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 12.sync-conflict-20261212-182751-WA6PAZY.md",
+    "Appunti Z/esercitazioni/ex 10.sync-conflict-20261212-182750-SVWW4ZQ.md",
+    "Appunti Z/esercitazioni/ex 1 (limite notevole sen x su x, dimostrazione).sync-conflict-20261212-182751-WA6PAZY.md",
+    "Appunti Z/esercitazioni/esercizi per casa 3 settimana (forze).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/Lavagna esercizzi 1 (cinematica e moto circolare).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/Lavagna esercizi 2 (limite notevole sen x su x).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/esercitazioni/Esercizi per casa 4 settimana (lavoro ed energia).sync-conflict-20261212-182751-WA6PAZY.md",
+    "Appunti Z/analisi matematica/ottobre/analisi matematica 21 10 (massimi e minimi).sync-conflict-20261212-182750-WA6PAZY.md",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "img/Pasted image 20261208183208.png",
+    "img/Pasted image 20261208180500.png",
+    "img/Pasted image 20261208180440.png",
+    "img/Pasted image 20261208180429.png",
+    "img/Pasted image 20261208175955.png",
+    "img/Pasted image 20261208175930.png",
+    "img/Pasted image 20261208175623.png",
+    "img/Pasted image 20261208175504.png",
     "Appunti Z/esercitazioni/ex 14.md.bak-mark",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Z/analisi matematica/dicembre",
@@ -239,6 +226,7 @@
     "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
     "Appunti Z/fisica/settembre",
-    "Appunti Z/fisica/novembre"
+    "Appunti Z/fisica/novembre",
+    "Appunti Mike/Analisi 1/Untitled.base"
   ]
 }
