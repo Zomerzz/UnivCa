@@ -4,35 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "69f6735e83a56894",
+        "id": "566acad7239cc7e9",
         "type": "tabs",
         "children": [
           {
-            "id": "89f1b73d5ccd6568",
+            "id": "f49c1d8b74877bc3",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrale di Riemann.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Integrale di Riemann"
-            }
-          },
-          {
-            "id": "0f86f12b8daec14c",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Integrazione per parti"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nuova scheda"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -86,8 +71,8 @@
                 "showSearch": false,
                 "searchQuery": ""
               },
-              "icon": "lucide-bookmark",
-              "title": "Segnalibri"
+              "icon": "lucide-ghost",
+              "title": "bookmarks"
             }
           }
         ]
@@ -149,8 +134,8 @@
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
-              "icon": "links-going-out",
-              "title": "Collegamenti in uscita"
+              "icon": "lucide-ghost",
+              "title": "outgoing-link"
             }
           },
           {
@@ -207,21 +192,17 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Apri selettore rapido": false,
-      "graph:Apri vista grafo": false,
-      "canvas:Crea nuova lavagna": false,
-      "daily-notes:Apri nota giornaliera": false,
-      "templates:Inserisci modello": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "command-palette:Apri riquadro comandi": false,
       "bases:Crea nuova Base": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "group-tabs:Recent tab groups": false,
       "obisidian-note-linker:Note Linker": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "group-tabs:Recent tab groups": false
     }
   },
-  "active": "0f86f12b8daec14c",
+  "active": "f49c1d8b74877bc3",
   "lastOpenFiles": [
     "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrale di Riemann.md",
     "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
