@@ -5,16 +5,18 @@
   "excalidraw-extras",
   "font-size",
   "group-tabs",
+  "handwriting-latex",
   "obsidian-icon-folder",
   "image-text-wrap",
   "obsidian-image-toolkit",
   "obsidian-latex-suite",
   "runnable-code-blocks",
   "mathematica-plot",
-  "obsidian-plugin-groups",
   "obisidian-note-linker",
   "omnisearch",
+  "obsidian-plugin-groups",
   "rainbow-colored-sidebar",
   "obsidian-smart-typography",
-  "obsidian-style-settings"
+  "obsidian-style-settings",
+  "excalidraw-quick-export"
 ]
