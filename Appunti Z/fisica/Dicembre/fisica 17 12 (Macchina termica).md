@@ -34,6 +34,13 @@ adiabatica, Q =0 ^zQm317PL
 
 ramo di impebole equilatera<aq ^jlDP5f1V
 
+entropia
+
+S 
+
+Variazioni di entropia DeltaS quando il gas passa da i a f
+S è una funzione di stato, dipende solo da p,v,n,T ^ht2nVhNz
+
 ## Embedded Files
 d86edc62af6f9117bfb7fe40314e06723e9e9d38: $$Q = \Delta T m c$$
 
@@ -76,6 +83,24 @@ a9a8f7f4cdb204936e37a2760f383fb576b0c542: $$\begin{aligned}
 & \text{a temperatura costante 0} \\
 & Q-L =0 \\
 & 
+\end{aligned}$$
+
+ed26e820a4b9403c404d039d2f58146b9aaca9ba: $$\begin{aligned}
+&\not{Q}-L = \Delta E_{\text{interna}} \\
+&-L = \frac{3}{2}nR\Delta T \\
+& pv = nRT \text{ equazione di stato dei gas perfetti} \\
+& d(pv) = d(nRT) \\
+& Vdp + pdv = nRdT \\
+& ndT = \frac{pdv + vdp}{R} = \frac{pdv +dvp}{C_{p}-C_{v}} \\
+& -L = \frac{3}{2}R \cdot n \cdot \Delta T & \frac{3}{2}R = C_{v}  \ \ \ -L = pdv\\
+& -pdv = c_{v}\cdot ndT \\
+& ndT = -\frac{p}{C_{v}} dv \\
+& \frac{pdv + vdp}{C_{p}-C_{v}} = -\frac{pdv}{C_{v}} \\
+& \left[ p+\frac{C_{p}-C_{v}}{C_{v}} p  \right]dv = -vdp \\
+& \frac{C_{p}}{C_{v}}p\ dv = -Vdp \\
+& \frac{C_{p}}{C_{v}} \frac{dv}{v} = -\frac{dp}{p} \\
+& \frac{dv}{v}+\frac{C_{v}}{C_{p}} \frac{dp}{p} =0 \\
+& \ln(V)+ \gamma \ln(p) =0 \implies pv^{\gamma}=\cos t
 \end{aligned}$$
 
 %%
@@ -431,18 +456,26 @@ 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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-ijRuCBcehQBdYGKIrKOABBkNDJahMAA7CL7AgAA=
+K2ACMLCAGMK3iBMKJGvlAZhXMKFhR0TqcXxVQgBE0BuVE0xubE1hiTJVRiQhSFKpMT4KQtzEKV9AFiX9AliaDAMKZkKcgNkKrAOsKuoEUKa2CUKKoHsLUIFULUADULSQJhAThUzBmhXhA2heTCrhRwAuhSxA6YFhA7hU1CHhRZVnha8KSaufAphXAAvhfMLFhS+QCKcdzVfKdzEVudyyKXcSKKQ8TueYKTXWS8TwAB0gXyHAAy/kMLFoIHBoACPA
+
+sgI2j6QKLEigAwBCAPxIJkLiS0QMyBjRSaKBgA6QRALigzQH6SuQCjyfYeaKu8FIgrRZkADRZYyIuTqKvqg6KcgE6L9AF+AMVjEx7RZaLrRYCVoQDABLof/BbRZWiAxY6KgxRHoQ4Oj1KgFkBHAIdgzRR6LAxZkAbRdKBsRZ8ilhlGKvRTGKG0Zt1cxVABvRV9ZurkWLvRaaRu5uWK/SUBTmcRNyPCBaLoxZkBhuX8LNgNWLMgK7AoKTMwYKW2LU
+
+xU2L9AFyBAWfM52xbN4QWfK1dOXIS9SY2K8xZkAhsLZBsxOigUxdOLixTWL1EF9Z5QD8RwQEuBEQPgBq7GSJSEt1tv5PNEl0VuKoQOyA2HGURBBDT0PxudkxeS0gIAEYA3klIk6FNaRfAKQhfSCOLSxZ1F1/sdxofCQARuWE0dRUSB/xb0AQcqzi/xcQAAIH5CEAFkiLYMEB9jBBLoCMMgj8b+E18MoA8QFHzg0NtCsJfhRtodZlY+UyBVYMoBNS
+
+KRgYoBhL/fNtCKJUtAl4DSx4gARKPxXoAKQBiy4AK+BzANCAJpBmUUKBmLYQL3gnWC6KJ1B1hNAL7dYQOJUH4FuC2JTAAiwL0BuJSBTxCRJKpJQgB+Jd+xkEB+KxKsxLWJQSBtxEWKZJaGpNxbdxVYF6BnKH2VhkNkA4JeghuLKECXhaOs6YBqKKNsIB0xC2xuLLhA3iUwACwIKhR1s5LYQKQBYJTRVzJcWwPxXYBdWhvhmAByA6YFY9oJT5L4Jd
+
+koXyBvgLBggAMWYiAbmJfiFQBkBYpfbBFwN9UDAPOL9MPJ8KNg6ADAGiZggGlKIWdcSIQA0BYpYwAEpYvFRsB+LHALlBfJQiB/GheAAINkBr6oyJbTIO0zKPxAGQOBROsGZLfxVwgAICQBcaKFLcAIqKe0JFK/JYRJCrJ8DUpeaQoJYWVWtChSzRZ6BX7FAB6wGYBepQrijRuCBcehQBdYGKIrKOABBkNDJahMAA7CL7AgAA
 ```
 %%
