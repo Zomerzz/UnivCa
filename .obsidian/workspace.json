@@ -4,31 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "5595bc694662fd7b",
+        "id": "35d5d0bb1c35efc9",
         "type": "tabs",
         "children": [
           {
-            "id": "578ccfb2eeac088e",
+            "id": "4bdf8853c86dec11",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
-            }
-          },
-          {
-            "id": "66d4ca57633f351b",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Es. Integrali Immediati"
+              "title": "fisica 17 12 (Macchina termica)"
             }
           }
         ]
@@ -192,12 +180,16 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "578ccfb2eeac088e",
+  "active": "4bdf8853c86dec11",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Novembre/fisica 27 11.md",
+    "Appunti Z/fisica/Novembre/fisica 20 11 (meccanica dei fluidi).md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
+    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
-    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "img/Pasted image 20261214175242.png",
     "img/Pasted image 20261214174329.png",
     "Appunti Mike/Analisi 1/TEORIA/Teoremi.md",
@@ -215,14 +207,10 @@
     "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).sync-conflict-20261212-182749-WA6PAZY.md",
     "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/fisica/ottobre/FIsica 01 10 (moto rettilineo uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.sync-conflict-20261212-182736-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).sync-conflict-20261212-182738-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).sync-conflict-20261212-182735-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).sync-conflict-20261212-182750-SVWW4ZQ.md",
-    "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 9.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 7 (energia e molla).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/Pasted image 20261213173848.png",
     "img/Pasted image 20261213164643.png",
