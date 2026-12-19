@@ -4,34 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "5595bc694662fd7b",
+        "id": "466b870c3871ec1e",
         "type": "tabs",
         "children": [
           {
-            "id": "578ccfb2eeac088e",
+            "id": "606ad9d157336630",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md"
+                "file": "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
+              "title": "Fluidi & FluidoDinamica"
             }
           },
           {
-            "id": "66d4ca57633f351b",
+            "id": "b5ab001034173903",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md"
+                "file": "Appunti Mike/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Es. Integrali Immediati"
+              "title": "Onde Stazionarie & Longitudinali"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,8 +193,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "578ccfb2eeac088e",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.sync-conflict-20261212-182805-SVWW4ZQ.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
     "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
@@ -203,7 +208,6 @@
     "Appunti Mike/Analisi 1/TEORIA/Teoremi.md",
     "Appunti Mike/Analisi 1/TEORIA/Definizioni.md",
     "Appunti Mike/Analisi 1/TEORIA/Dimostrazioni.md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
     "Excalidraw/Libraries/local-library.sync-conflict-20261212-182750-WA6PAZY.excalidrawlib",
     "Appunti Z/fondamenti di programmazione/fondamenti di programmazione 05 10 (tipi di dato).sync-conflict-20261212-182750-WA6PAZY.md",
@@ -220,9 +224,6 @@
     "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).sync-conflict-20261212-182738-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).sync-conflict-20261212-182735-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).sync-conflict-20261212-182750-SVWW4ZQ.md",
-    "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 9.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 7 (energia e molla).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/Pasted image 20261213173848.png",
     "img/Pasted image 20261213164643.png",
