@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "606ad9d157336630",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Fluidi & FluidoDinamica"
-            }
-          },
-          {
             "id": "b5ab001034173903",
             "type": "leaf",
             "state": {
@@ -31,8 +19,7 @@
               "title": "Onde Stazionarie & Longitudinali"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -193,11 +180,11 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "38f4c57ea908ae9c",
+  "active": "b5ab001034173903",
   "lastOpenFiles": [
-    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
-    "Appunti Mike/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
+    "Appunti Mike/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
+    "Appunti Mike/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.sync-conflict-20261212-182805-SVWW4ZQ.md",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
     "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
