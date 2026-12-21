@@ -4,31 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "144124f5a43776b0",
+        "id": "011e2497a19b641d",
         "type": "tabs",
         "children": [
           {
-            "id": "cb0a5508c21c124a",
+            "id": "6ece49a435371de1",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex 16.md"
+                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "ex 16"
-            }
-          },
-          {
-            "id": "ebf98599b5ebaed8",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "fisica 03 12 ( onde 2 )"
+              "title": "Equazioni Differenziali"
             }
           }
         ]
@@ -51,13 +39,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -181,9 +169,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Apri riquadro comandi": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "bases:Crea nuova Base": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
@@ -192,53 +180,52 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "cb0a5508c21c124a",
+  "active": "6ece49a435371de1",
   "lastOpenFiles": [
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
-    "Appunti Z/esercitazioni/ex 16.md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Rotolamento.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Quantita di moto.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Moto Circolare Uniforme.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento Torcente & Forza Angolare.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento d'inerzia.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Forza & Moto (Cap 5.).md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(6° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
+    "img/Pasted image 20261220225751.png",
+    "img/Pasted image 20261220224453.png",
+    "img/Pasted image 20261220222757.png",
+    "img/Pasted image 20261220220448.png",
+    "img/Pasted image 20261220215350.png",
+    "img/Pasted image 20261220212524.png",
+    "img/Pasted image 20261220184244.png",
+    "img/Pasted image 20261220175950.png",
+    "img/Pasted image 20261220173704.png",
+    "img/Pasted image 20261220172226.png",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Analisi 1",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/1° Semestre",
+    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.sync-conflict-20261212-182805-SVWW4ZQ.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Integrali Immediati.md",
+    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Teoremi.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Definizioni.md",
+    "Appunti Mike/Analisi 1/TEORIA/Dimostrazioni.md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
+    "Excalidraw/Libraries/local-library.sync-conflict-20261212-182750-WA6PAZY.excalidrawlib",
+    "Appunti Z/fondamenti di programmazione/fondamenti di programmazione 05 10 (tipi di dato).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fondamenti di programmazione/fondamentali di programmazione 28 09 (presentazione del corso).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/settembre/fisica 29 09.sync-conflict-20261212-182752-SVWW4ZQ.md",
+    "Appunti Z/fisica/ottobre/fisica 20 10 (forze conservative).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/ottobre/fisica 09 10 (leggi di Newton).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/ottobre/fisica 08 10 (moto circolare uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).sync-conflict-20261212-182749-WA6PAZY.md",
+    "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/ottobre/FIsica 01 10 (moto rettilineo uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
-    "img/Pasted image 20261209180128.png",
-    "img/Pasted image 20261209173247.png",
-    "img/Pasted image 20261208183208.png",
-    "img/Pasted image 20261208180500.png",
-    "img/Pasted image 20261208180440.png",
-    "img/Pasted image 20261208180429.png",
-    "img/Pasted image 20261208175955.png",
-    "img/Pasted image 20261208175930.png",
-    "img/Pasted image 20261208175623.png",
-    "img/Pasted image 20261208175504.png",
-    "Appunti Z/esercitazioni/ex 14.md.bak-mark"
+    "Appunti Z/esercitazioni/ex 14.md.bak-mark",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Z/analisi matematica/dicembre",
+    "Appunti Z/fisica/Dicembre",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 26 11 (equazioni differenziali di primo ordine).html",
+    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf",
+    "Appunti Z/fisica/settembre"
   ]
 }
