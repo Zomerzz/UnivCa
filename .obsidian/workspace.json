@@ -25,10 +25,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 10 12.md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 04 12 (sonore)"
+              "title": "fisica 10 12"
             }
           }
         ],
@@ -195,11 +195,25 @@
   },
   "active": "ebf98599b5ebaed8",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "img/Pasted image 20261220225751.png",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio Funzione 2.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio di funzione.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Massimi e minimi (Rolle, La Grange).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Lagrance(criterio monotonia).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Integrale di Riemann.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Algebra Dev, Teorema F Inversa, Fermat).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Teoremi.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Definizioni.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
     "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
     "Appunti Z/esercitazioni/ex 16.md",
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Rotolamento.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Quantita di moto.md",
@@ -209,19 +223,7 @@
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Forza & Moto (Cap 5.).md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(6° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
@@ -229,7 +231,6 @@
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Analisi 1",
     "Appunti Mike/1° Semestre",
-    "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
     "img/Pasted image 20261208183208.png",
@@ -238,8 +239,6 @@
     "img/Pasted image 20261208180429.png",
     "img/Pasted image 20261208175955.png",
     "img/Pasted image 20261208175930.png",
-    "img/Pasted image 20261208175623.png",
-    "img/Pasted image 20261208175504.png",
-    "Appunti Z/esercitazioni/ex 14.md.bak-mark"
+    "img/Pasted image 20261208175623.png"
   ]
 }
