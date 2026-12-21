@@ -8,15 +8,39 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1814408162e9ae3b",
+            "id": "cb0a5508c21c124a",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/Lavagna esercizi 2 (limite notevole sen x su x).sync-conflict-20261212-182750-WA6PAZY.md"
+                "file": "Appunti Z/esercitazioni/ex 16.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Lavagna esercizi 2 (limite notevole sen x su x).sync-conflict-20261212-182750-WA6PAZY"
+              "title": "ex 16"
+            }
+          },
+          {
+            "id": "464b7fec1f66fd18",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "fisica 01 12 ( onde )"
+            }
+          },
+          {
+            "id": "ebf98599b5ebaed8",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "fisica 03 12 ( onde 2 )"
             }
           }
         ]
@@ -180,8 +204,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "1814408162e9ae3b",
+  "active": "cb0a5508c21c124a",
   "lastOpenFiles": [
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/esercitazioni/ex 16.md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
+    "Appunti Z/esercitazioni/Lavagna esercizi 2 (limite notevole sen x su x).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 14.md",
     "Appunti Z/esercitazioni/ex8 (integrali per sostituzione e per parti).md",
     "Appunti Z/esercitazioni/ex 15.sync-conflict-20261212-182750-WA6PAZY.md",
@@ -204,10 +232,6 @@
     "Appunti Z/esercitazioni/ex 9.sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 7 (energia e molla).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 6 (teorema di Rolle).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 5 (teorema di Rolle).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 4 (teorema di Lagrange).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 3 (teorema di Fermat).sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Z/esercitazioni/ex 2 (centro di massa del cubo).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/Pasted image 20261209180128.png",
     "img/Pasted image 20261209173247.png",
