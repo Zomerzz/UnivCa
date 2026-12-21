@@ -16,10 +16,23 @@
                 "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
+              "title": "ex 16"
+            }
+          },
+          {
+            "id": "ebf98599b5ebaed8",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "fisica 04 12 (sonore)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,7 +193,7 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "6ece49a435371de1",
+  "active": "ebf98599b5ebaed8",
   "lastOpenFiles": [
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
