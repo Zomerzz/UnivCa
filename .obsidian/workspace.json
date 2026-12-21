@@ -16,23 +16,23 @@
                 "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
               },
               "icon": "excalidraw-icon",
-              "title": "18_11_2026 proseguo integrali, primitiva"
+              "title": "Equazioni Differenziali"
             }
           },
           {
-            "id": "1cc1a0fc10f87137",
+            "id": "012d7abf0ae6f828",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 10 12.md"
+                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 10 12"
+              "title": "Eq. Diff. Di Ordine N"
             }
           }
         ],
-        "currentTab": 19
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 305
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -187,17 +187,16 @@
       "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "c60da7275c223bc2",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
     "img/Pasted image 20261220225751.png",
@@ -210,7 +209,6 @@
     "img/Pasted image 20261220175950.png",
     "img/Pasted image 20261220173704.png",
     "img/Pasted image 20261220172226.png",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/1° Semestre",
