@@ -25,13 +25,14 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 03 12 ( onde 2 )"
+              "title": "fisica 04 12 (sonore)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,7 +193,7 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "cb0a5508c21c124a",
+  "active": "ebf98599b5ebaed8",
   "lastOpenFiles": [
     "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
     "Appunti Z/esercitazioni/ex 16.md",
