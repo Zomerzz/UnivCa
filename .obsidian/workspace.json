@@ -18,8 +18,21 @@
               "icon": "excalidraw-icon",
               "title": "Eq. Diff. Di Ordine N"
             }
+          },
+          {
+            "id": "a3cff6a5026cf874",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Eq. Diff. N"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -38,7 +51,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -206,8 +219,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "a348ab8a9c3b5360",
+  "active": "a3cff6a5026cf874",
   "lastOpenFiles": [
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
@@ -240,7 +255,6 @@
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio Funzione 2.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio di funzione.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Massimi e minimi (Rolle, La Grange).md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
@@ -252,7 +266,6 @@
     "img/Pasted image 20261101214022.png",
     "img/Pasted image 20261030190535.png",
     "img/Pasted image 20261030173924.png",
-    "img/Pasted image 20261030150047.png",
-    "img/Pasted image 20261030011447.png"
+    "img/Pasted image 20261030150047.png"
   ]
 }
