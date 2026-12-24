@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "566acad7239cc7e9",
+        "id": "2e1a9f651c346046",
         "type": "tabs",
         "children": [
           {
-            "id": "f49c1d8b74877bc3",
+            "id": "a348ab8a9c3b5360",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -192,6 +192,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "handwriting-latex:Handwriting to LaTeX": false,
       "audio-recorder:Avvia/ferma registrazione": false,
       "command-palette:Apri riquadro comandi": false,
       "bases:Crea nuova Base": false,
@@ -202,8 +203,13 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "36678af9002ac7a4",
+  "active": "a348ab8a9c3b5360",
   "lastOpenFiles": [
+    "Appunti Mike/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Z/analisi matematica/settembre/analisi matematica 30 09 (punti interni e frontiera).md",
+    "Appunti Z/analisi matematica/settembre/analisi matematica 29 09 (modulo e disequazioni).md",
+    "Appunti Z/analisi matematica/settembre/analisi matematica 28 09 (insiemi).md",
+    "Appunti Z/analisi matematica/settembre",
     "img/Pasted image 20261122230907.png",
     "img/Pasted image 20261122230842.png",
     "img/Pasted image 20261122230826.png",
@@ -238,17 +244,12 @@
     "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/fisica/ottobre/fisica 06 10 (2) (esercizi tensione, centro di massa e razzo).md",
     "Appunti Z/fisica/ottobre/Fisica 06 10 (moto in 2 e 3 dimensioni).md",
-    "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).sync-conflict-20261212-182749-WA6PAZY.md",
-    "Appunti Z/fisica/ottobre/fisica 02 10 (esercizi di cinematica 1D).md",
-    "Appunti Z/fisica/ottobre/FIsica 01 10 (moto rettilineo uniforme).sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Z/fisica/ottobre",
     "Appunti Z/fisica/settembre",
     "Appunti Z/fisica/Novembre",
     "Appunti Z/fisica/Dicembre",
     "Appunti Z/fisica",
-    "Appunti Z/esercitazioni/ex 14.md.sync-conflict-20261212-182751-WA6PAZY.bak-mark",
     "img/sinx x.png",
-    "img/Pasted image 20261117224420.png",
-    "img/Pasted image 20261114190945.png"
+    "img/Pasted image 20261117224420.png"
   ]
 }
