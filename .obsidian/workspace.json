@@ -30,8 +30,21 @@
               "icon": "excalidraw-icon",
               "title": "Es. Eq. Diff. N"
             }
+          },
+          {
+            "id": "6a1f43afdca5eefd",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equazioni Differenziali"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -109,8 +122,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298,
-    "collapsed": true
+    "width": 298
   },
   "right": {
     "id": "a2d98502a32abdc2",
@@ -218,10 +230,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "a348ab8a9c3b5360",
+  "active": "6a1f43afdca5eefd",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
