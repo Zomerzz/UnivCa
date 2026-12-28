@@ -1,46 +1,20 @@
 {
   "main": {
-    "id": "b6a29d95a71e7482",
+    "id": "b9c29c689b528b71",
     "type": "split",
     "children": [
       {
-        "id": "2e1a9f651c346046",
+        "id": "0b5365ee0be6b83b",
         "type": "tabs",
         "children": [
           {
-            "id": "a348ab8a9c3b5360",
+            "id": "bd4da37818d40b68",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Eq. Diff. Di Ordine N"
-            }
-          },
-          {
-            "id": "a3cff6a5026cf874",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Es. Eq. Diff. N"
-            }
-          },
-          {
-            "id": "6a1f43afdca5eefd",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Equazioni Differenziali"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -49,15 +23,16 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "2eefd662f7568e10",
+    "id": "f90a925bddf11987",
     "type": "split",
     "children": [
       {
-        "id": "c5145c44709b1a41",
+        "id": "8a0740bb57972b90",
         "type": "tabs",
+        "dimension": 58.94346617238183,
         "children": [
           {
-            "id": "9b34360fe36afb76",
+            "id": "38f4c57ea908ae9c",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -72,7 +47,7 @@
             }
           },
           {
-            "id": "debdbd5baf48bfb5",
+            "id": "fd6ba17a0989dc5c",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -87,28 +62,16 @@
               "icon": "lucide-search",
               "title": "Ricerca"
             }
-          },
-          {
-            "id": "b7abe33a045ef509",
-            "type": "leaf",
-            "state": {
-              "type": "bookmarks",
-              "state": {
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-ghost",
-              "title": "bookmarks"
-            }
           }
         ]
       },
       {
-        "id": "fbca3dac8ea439b0",
+        "id": "deeb9aa6cd61bfb9",
         "type": "tabs",
+        "dimension": 41.05653382761816,
         "children": [
           {
-            "id": "36678af9002ac7a4",
+            "id": "63b486af163b355e",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -121,23 +84,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298
+    "width": 302.5762481689453
   },
   "right": {
-    "id": "a2d98502a32abdc2",
+    "id": "1338e7bce472a31c",
     "type": "split",
     "children": [
       {
-        "id": "4f5b6c808533d3be",
+        "id": "36e1b3e7bd833c93",
         "type": "tabs",
         "children": [
           {
-            "id": "231d6358f4211210",
+            "id": "5a68f68b7b397515",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
+                "file": "analisi matematica/analisi 30 09.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,21 +114,22 @@
             }
           },
           {
-            "id": "8532fa061ee18e07",
+            "id": "4c470b95bf132a9e",
             "type": "leaf",
             "state": {
-              "type": "outgoing-link",
+              "type": "outline",
               "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "file": "analisi matematica/analisi 30 09.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
-              "icon": "lucide-ghost",
-              "title": "outgoing-link"
+              "icon": "lucide-list",
+              "title": "Struttura"
             }
           },
           {
-            "id": "733b705ee3e7f08f",
+            "id": "c74e35042fa5e00f",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -180,7 +144,7 @@
             }
           },
           {
-            "id": "e8d93ab83bef0e00",
+            "id": "970f1414292fceed",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -192,90 +156,75 @@
               "icon": "lucide-archive",
               "title": "Tutte le proprietà"
             }
-          },
-          {
-            "id": "93dff1ac9325a39d",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "Appunti Mike/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Struttura"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "handwriting-latex:Handwriting to LaTeX": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "command-palette:Apri riquadro comandi": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "bases:Crea nuova Base": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
+      "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "omnisearch:Omnisearch": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "a3cff6a5026cf874",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md",
+    "img/Pasted image 20261221224625.png",
+    "img/Pasted image 20261221224121.png",
+    "img/Pasted image 20261221223859.png",
+    "img/Pasted image 20261221222455.png",
+    "img/Pasted image 20261221222410.png",
+    "img/Pasted image 20261221221716.png",
+    "img/Pasted image 20261221221556.png",
+    "img/Pasted image 20261221220644.png",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
+    "Appunti Z/esercitazioni/ex 16.md",
+    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio Funzione 2.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio di funzione.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Massimi e minimi (Rolle, La Grange).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Lagrance(criterio monotonia).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Integrale di Riemann.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Integrazione per parti.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Algebra Dev, Teorema F Inversa, Fermat).md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Teoremi.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Definizioni.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Rotolamento.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Quantita di moto.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Moto Circolare Uniforme.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento Torcente & Forza Angolare.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento d'inerzia.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Forza & Moto (Cap 5.).md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Esercitazione.md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Es. Tutoraggio(cinetica, potenziale etc).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Es. Tutoraggio Prima Prova Parziale.md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Es. Tutoraggio (QDM CDM etc...).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Es. Tutoraggio (Piani Inclinati).md",
-    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Es. (a Caso).md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio Funzione 2.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Studio di funzione.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI/Polinomio di Taylor.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Analisi 1",
-    "Appunti Mike/1° Semestre",
-    "img/Pasted image 20261122230907.png",
-    "img/Pasted image 20261122230842.png",
-    "img/Pasted image 20261122230826.png",
-    "img/Pasted image 20261101214022.png",
-    "img/Pasted image 20261030190535.png",
-    "img/Pasted image 20261030173924.png",
-    "img/Pasted image 20261030150047.png"
+    "Appunti Mike/1° Semestre"
   ]
 }
