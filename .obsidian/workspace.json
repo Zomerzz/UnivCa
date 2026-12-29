@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "0b5365ee0be6b83b",
+        "id": "64dbfbe500f9a6e6",
         "type": "tabs",
         "children": [
           {
-            "id": "bd4da37818d40b68",
+            "id": "1ee299a87a334b8e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-29 11.42.12.excalidraw"
             }
           }
         ]
@@ -178,8 +180,9 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "38f4c57ea908ae9c",
+  "active": "1ee299a87a334b8e",
   "lastOpenFiles": [
+    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
@@ -190,7 +193,6 @@
     "img/Pasted image 20261221222410.png",
     "img/Pasted image 20261221221716.png",
     "img/Pasted image 20261221221556.png",
-    "img/Pasted image 20261221220644.png",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "Appunti Z/esercitazioni/ex 16.md",
