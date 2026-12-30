@@ -43,7 +43,8 @@
               "title": "Equazioni Differenziali"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,10 +205,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "536ac087cbbd81f9",
+  "active": "54033cb8a8e2a3a6",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "img/Pasted image 20261224184629.png",
