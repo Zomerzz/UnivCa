@@ -27,8 +27,8 @@
               "state": {
                 "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md"
               },
-              "icon": "excalidraw-icon",
-              "title": "analisi matematica 03 12"
+              "icon": "lucide-ghost",
+              "title": "excalidraw"
             }
           }
         ]
@@ -57,7 +57,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -181,15 +181,13 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "handwriting-latex:Handwriting to LaTeX": false,
-      "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
-      "omnisearch:Omnisearch": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "group-tabs:Recent tab groups": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "group-tabs:Recent tab groups": false,
+      "handwriting-latex:Handwriting to LaTeX": false
     }
   },
   "active": "21b71e48c22b351b",
