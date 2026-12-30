@@ -4,31 +4,43 @@
     "type": "split",
     "children": [
       {
-        "id": "a7f0449413b243b2",
+        "id": "5e12f1341abe5f52",
         "type": "tabs",
         "children": [
           {
-            "id": "21b71e48c22b351b",
+            "id": "536ac087cbbd81f9",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md"
+                "file": "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-29 11.42.12.excalidraw"
+              "title": "Es. Eq. Diff. N"
             }
           },
           {
-            "id": "66971ee0a460a822",
+            "id": "54033cb8a8e2a3a6",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md"
+                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md"
               },
-              "icon": "lucide-ghost",
-              "title": "excalidraw"
+              "icon": "excalidraw-icon",
+              "title": "Eq. Diff. Di Ordine N"
+            }
+          },
+          {
+            "id": "b1b2284d0b690cc6",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Equazioni Differenziali"
             }
           }
         ]
@@ -51,7 +63,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -98,7 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 303
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -184,49 +196,50 @@
       "command-palette:Open command palette": false,
       "audio-recorder:Start/stop recording": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "group-tabs:Recent tab groups": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
+      "group-tabs:Recent tab groups": false
     }
   },
-  "active": "21b71e48c22b351b",
+  "active": "536ac087cbbd81f9",
   "lastOpenFiles": [
+    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
+    "Appunti Z/fisica/- pdf",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "img/Pasted image 20261230182219.png",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
-    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
-    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
-    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
-    "Appunti Z/fisica/novembre/fisica 27 11.md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.md",
-    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
-    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
-    "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
+    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Teoremi.md",
+    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
+    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
+    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
+    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
+    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
+    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
+    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
+    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
+    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
+    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
     "img/Pasted image 20261221224625.png",
     "img/Pasted image 20261221224121.png",
     "img/Pasted image 20261221223859.png",
     "img/Pasted image 20261221222455.png",
     "img/Pasted image 20261221222410.png",
     "img/Pasted image 20261221221716.png",
-    "img/Pasted image 20261221221556.png",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Z/esercitazioni/ex 16.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.sync-conflict-20261212-182750-WA6PAZY.md",
@@ -238,7 +251,6 @@
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Analisi 1"
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI"
   ]
 }
