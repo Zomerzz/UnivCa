@@ -31,7 +31,8 @@
               "title": "Es. Successioni Numeriche"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,14 +193,15 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "90621dcd399dc0cf",
+  "active": "62e0c6d2a5694968",
   "lastOpenFiles": [
+    "img/Pasted image 20261231184735.png",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Successioni Numeriche.md",
     "img/Pasted image 20261231183550.png",
     "img/Pasted image 20261231182731.png",
     "img/Pasted image 20261231182222.png",
     "img/Pasted image 20261231181627.png",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
     "img/Pasted image 20261231164320.png",
     "img/Pasted image 20261231163935.png",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
