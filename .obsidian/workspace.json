@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "a7f0449413b243b2",
+        "id": "35d5d0bb1c35efc9",
         "type": "tabs",
         "children": [
           {
-            "id": "21b71e48c22b351b",
+            "id": "4bdf8853c86dec11",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 17 12 (Macchina termica)"
+              "title": "fisica 15 12 (la teoria cinetica del gas)"
             }
           }
         ]
@@ -39,7 +39,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594
+    "width": 305
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -169,64 +169,64 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "command-palette:Apri riquadro comandi": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
+      "bases:Crea nuova Base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "21b71e48c22b351b",
+  "active": "4bdf8853c86dec11",
   "lastOpenFiles": [
-    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
-    "Appunti Z/fisica/- pdf",
-    "img/Pasted image 20261230182219.png",
-    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
-    "Appunti Z/fisica/novembre/fisica 27 11.md",
-    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
-    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
-    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
-    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
-    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.md",
-    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
-    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
-    "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
-    "img/Pasted image 20261224184629.png",
-    "img/Pasted image 20261224184540.png",
-    "img/Pasted image 20261224183816.png",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
-    "img/Pasted image 20261221224625.png",
-    "img/Pasted image 20261221224121.png",
-    "img/Pasted image 20261221223859.png",
-    "img/Pasted image 20261221222455.png",
-    "img/Pasted image 20261221222410.png",
-    "img/Pasted image 20261221221716.png",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "img/Pasted image 20261230182219.png",
+    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
     "Appunti Z/esercitazioni/ex 16.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Urti Anelastici & Elastici.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Rotolamento.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Quantita di moto.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Moto Circolare Uniforme.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento Torcente & Forza Angolare.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Momento d'inerzia.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Forza & Moto (Cap 5.).md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Equilibrio.md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(9° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(7° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(6° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(5° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(4° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(3° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(10° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (8° Settimana).md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio (2° Settimana).md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
-    "Appunti Mike/1° Semestre",
-    "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.sync-conflict-20261212-182750-WA6PAZY.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
-    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.sync-conflict-20261212-182805-SVWW4ZQ.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/Esercitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI"
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
+    "Appunti Mike/1° Semestre/Analisi 1",
+    "img/Pasted image 20261214175242.png",
+    "img/Pasted image 20261214174329.png",
+    "img/Pasted image 20261213173848.png",
+    "img/Pasted image 20261213164643.png",
+    "img/Pasted image 20261213160436.png",
+    "img/Pasted image 20261213150619.png",
+    "img/Pasted image 20261213144927.png",
+    "img/Pasted image 20261209180128.png",
+    "img/Pasted image 20261209173247.png"
   ]
 }
