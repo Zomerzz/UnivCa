@@ -186,10 +186,10 @@
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "group-tabs:Recent tab groups": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "group-tabs:Recent tab groups": false
     }
   },
   "active": "21b71e48c22b351b",
