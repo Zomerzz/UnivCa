@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "c77b1f0f461f15fc",
+        "id": "a7f0449413b243b2",
         "type": "tabs",
         "children": [
           {
-            "id": "90621dcd399dc0cf",
+            "id": "21b71e48c22b351b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Successioni Numeriche"
+              "title": "fisica 17 12 (Macchina termica)"
             }
           }
         ]
@@ -39,13 +39,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -169,58 +169,58 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "90621dcd399dc0cf",
+  "active": "21b71e48c22b351b",
   "lastOpenFiles": [
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
     "Appunti Z/fisica/- pdf",
     "img/Pasted image 20261230182219.png",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Equazioni Differenziali.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
+    "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
+    "Appunti Z/fisica/novembre/fisica 27 11.md",
+    "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
+    "Appunti Z/fisica/Dicembre/fisica 03 12 ( onde 2 ).md",
+    "Appunti Z/fisica/Dicembre/fisica 04 12 (sonore).md",
+    "Appunti Z/fisica/Dicembre/fisica 10 12.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
+    "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
+    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
+    "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
     "img/Pasted image 20261224184629.png",
     "img/Pasted image 20261224184540.png",
     "img/Pasted image 20261224183816.png",
-    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Teoremi.md",
-    "Appunti Z/analisi matematica/novembre/analisi matematica 18 11 (primitive, sostituzione e per parti).md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.md",
-    "Appunti Emanuel/fondamenti programmazione/variabili e tipi Ram 05-10-2026.md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Emanuel/matematica/Drawing 2026-12-10 08.46.39.excalidraw.md",
-    "Appunti Emanuel/fondamenti programmazione/scanf 07-10-06.md",
-    "Appunti Emanuel/fondamenti programmazione/Esempio per il compito, forse liste e file.md",
-    "Appunti Emanuel/matematica/Equazioni differenziali lineari di ordine n a coefficenti costanti.md",
-    "Appunti Emanuel/matematica/differenziali EDO-Bernoulli.md",
-    "Appunti Emanuel/matematica/Equazioni differenziali ordinarie primordine.md",
-    "Appunti Emanuel/Fisica/Le Rotazioni 03_11_2026.md",
-    "Appunti Emanuel/Fisica/15_10_2026 newton ed esercizio sulle montagne russe.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
-    "Appunti Emanuel/matematica/23_11_2026 Integrali delle funzioni razionali fratte.md",
-    "Appunti Emanuel/matematica/ultima parte integrazione per parti.md",
     "img/Pasted image 20261221224625.png",
     "img/Pasted image 20261221224121.png",
     "img/Pasted image 20261221223859.png",
     "img/Pasted image 20261221222455.png",
     "img/Pasted image 20261221222410.png",
     "img/Pasted image 20261221221716.png",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Z/esercitazioni/ex 16.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Equilibrio & Gravitazione.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/Analisi 1/ESERCIZI/Es. Integrali Immediati.sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
+    "Appunti Mike/Fisica 1/TEORIA/Oscillazioni & Moto Armonico.sync-conflict-20261212-182805-SVWW4ZQ.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI",
