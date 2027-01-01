@@ -31,7 +31,8 @@
               "title": "Teoria Cinetica dei Gas"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,10 +193,10 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "949ff25acf739074",
+  "active": "f79a4ce4a68418ec",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "img/Pasted image 20270101163949.png",
