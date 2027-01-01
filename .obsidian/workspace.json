@@ -18,8 +18,21 @@
               "icon": "excalidraw-icon",
               "title": "Termodinamica"
             }
+          },
+          {
+            "id": "f79a4ce4a68418ec",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Termodinamica"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,10 +193,12 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "949ff25acf739074",
+  "active": "f79a4ce4a68418ec",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "img/Pasted image 20270101163949.png",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Drawing 2027-01-01 15.24.30.excalidraw.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
@@ -216,8 +231,6 @@
     "Appunti Emanuel/Fisica/Calore termodinamica.md",
     "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
     "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
-    "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
