@@ -8,20 +8,51 @@
         "type": "tabs",
         "children": [
           {
+            "id": "ff4a821c85098e26",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(11° Settimana).md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Es. Tutoraggio(11° Settimana)"
+            }
+          },
+          {
+            "id": "77ff389479b48711",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Termodinamica"
+            }
+          },
+          {
+            "id": "34e6d3d089182aa5",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Teoria Cinetica dei Gas"
+            }
+          },
+          {
             "id": "9068a3ce26b6b3f5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md"
               },
-              "icon": "lucide-file",
-              "title": "Ciclo Di Carnot"
+              "icon": "excalidraw-icon",
+              "title": "Entropia & Secondo Principio Termodinamica"
             }
           }
         ]
@@ -44,7 +75,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,26 +216,27 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "9068a3ce26b6b3f5",
+  "active": "ff4a821c85098e26",
   "lastOpenFiles": [
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO/Es. Tutoraggio(11° Settimana).md",
+    "img/Pasted image 20270102212925.png",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
     "Appunti Z/esercitazioni/ex jan 1.md",
     "Appunti Z/esercitazioni/esercizi per casa 3 settimana (forze).md",
     "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "img/Pasted image 20270102172153.png",
     "img/Pasted image 20270102172040.png",
     "img/Pasted image 20270102151459.png",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/CicloCarnot.html",
-    "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
     "img/Pasted image 20270101163949.png",
     "img/Pasted image 20270101144336.png",
     "img/Pasted image 20270101143621.png",
     "img/Pasted image 20261231192446.png",
     "img/Pasted image 20261231185553.png",
     "img/Pasted image 20261231184735.png",
-    "img/Pasted image 20261231183550.png",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Successioni Numeriche.md",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
     "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
@@ -224,8 +256,6 @@
     "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
     "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
     "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
-    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
