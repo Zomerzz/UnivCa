@@ -4,19 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "a7f0449413b243b2",
+        "id": "7835b554a154fb7b",
         "type": "tabs",
         "children": [
           {
-            "id": "21b71e48c22b351b",
+            "id": "9068a3ce26b6b3f5",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Appunti Z/esercitazioni/ex jan 1.md"
+                "file": "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "excalidraw-icon",
-              "title": "ex jan 1"
+              "icon": "lucide-file",
+              "title": "Ciclo Di Carnot"
             }
           }
         ]
@@ -45,7 +50,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora file"
+              "title": "Files"
             }
           },
           {
@@ -86,8 +91,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 486.61106872558594,
-    "collapsed": true
+    "width": 269
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -175,17 +179,15 @@
       "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
-      "command-palette:Apri riquadro comandi": false,
-      "bases:Crea nuova Base": false,
-      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "21b71e48c22b351b",
+  "active": "9068a3ce26b6b3f5",
   "lastOpenFiles": [
+    "Appunti Z/esercitazioni/ex jan 1.md",
     "Appunti Z/esercitazioni/esercizi per casa 3 settimana (forze).md",
     "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "img/Pasted image 20270102172153.png",
@@ -201,7 +203,6 @@
     "img/Pasted image 20261231185553.png",
     "img/Pasted image 20261231184735.png",
     "img/Pasted image 20261231183550.png",
-    "Appunti Z/esercitazioni/ex jan 1.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
     "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Successioni Numeriche.md",
