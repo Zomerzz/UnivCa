@@ -4,47 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "6ae2de6417b132d7",
+        "id": "a7f0449413b243b2",
         "type": "tabs",
         "children": [
           {
-            "id": "949ff25acf739074",
+            "id": "21b71e48c22b351b",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md"
+                "file": "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md"
               },
               "icon": "excalidraw-icon",
-              "title": "Termodinamica"
-            }
-          },
-          {
-            "id": "f79a4ce4a68418ec",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Teoria Cinetica dei Gas"
-            }
-          },
-          {
-            "id": "3460ad1d1be9fd7c",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Entropia & Secondo Principio Termodinamica"
+              "title": "fisica 17 12 (Macchina termica)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -64,13 +39,13 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byCreatedTimeReverse",
+                "sortOrder": "alphabetical",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Esplora file"
             }
           },
           {
@@ -111,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 307
+    "width": 486.61106872558594
   },
   "right": {
     "id": "1338e7bce472a31c",
@@ -194,45 +169,38 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
-      "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false,
+      "audio-recorder:Avvia/ferma registrazione": false,
       "omnisearch:Omnisearch": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false,
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "3460ad1d1be9fd7c",
+  "active": "21b71e48c22b351b",
   "lastOpenFiles": [
     "img/Pasted image 20270102151459.png",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
-    "Appunti Z/esercitazioni/ex jan 1.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Onde Stazionarie & Longitudinali.md",
     "img/Pasted image 20270101163949.png",
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Drawing 2027-01-01 15.24.30.excalidraw.md",
-    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Successioni Numeriche.md",
     "img/Pasted image 20270101144336.png",
     "img/Pasted image 20270101143621.png",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 03 12.md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 02 12.md",
     "img/Pasted image 20261231192446.png",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).md",
-    "Appunti Z/analisi matematica/dicembre/analisi matematica 10 12 ( sucessioni numeriche ).sync-conflict-20261212-182736-SVWW4ZQ.md",
-    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
-    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
     "img/Pasted image 20261231185553.png",
     "img/Pasted image 20261231184735.png",
     "img/Pasted image 20261231183550.png",
     "img/Pasted image 20261231182731.png",
     "img/Pasted image 20261231182222.png",
     "img/Pasted image 20261231181627.png",
+    "Appunti Z/esercitazioni/ex jan 1.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Successioni Numeriche.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Successioni Numeriche.md",
+    "Appunti Z/fisica/- pdf/Fondamenti di fisica (David Halliday, Robert Resnick, Jearl Walker) (Z-Library).pdf_Zone.Identifier",
+    "Appunti Z/fisica/- pdf",
     "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "Appunti Z/fisica/novembre/fisica 27 11.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
@@ -241,8 +209,17 @@
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
+    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
+    "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
     "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
+    "Appunti Emanuel/Fisica/Calore termodinamica.md",
+    "Appunti Emanuel/Fisica/moto armonico pc scarico appunti sul quaderno o fine verde scuro o viola.md",
+    "Appunti Emanuel/Fisica/moto armonico 26_11_2026.md",
+    "Appunti Emanuel/Fisica/conservazione dell'energia cinetica.md",
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI/Es. Eq. Diff. N.md",
+    "Appunti Emanuel/matematica/18_11_2026 proseguo integrali, primitiva.md",
+    "Appunti Mike/1° Semestre/Analisi 1/TEORIA/Eq. Diff. Di Ordine N.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
@@ -250,8 +227,6 @@
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI/TUTORAGGIO",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Analisi 1"
+    "Appunti Mike/1° Semestre/Fisica 1"
   ]
 }
