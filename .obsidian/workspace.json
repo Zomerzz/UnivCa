@@ -183,13 +183,23 @@
               "icon": "lucide-archive",
               "title": "Tutte le proprietà"
             }
+          },
+          {
+            "id": "9e2352c2fd94a51b",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 355,
     "collapsed": true
   },
   "left-ribbon": {
@@ -207,6 +217,8 @@
   },
   "active": "e357b14810589053",
   "lastOpenFiles": [
+    "img/Pasted image 20270102172153.png",
+    "img/Pasted image 20270102172040.png",
     "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
@@ -234,7 +246,6 @@
     "img/Pasted image 20261231184735.png",
     "img/Pasted image 20261231183550.png",
     "img/Pasted image 20261231182731.png",
-    "img/Pasted image 20261231182222.png",
     "Appunti Z/fisica/Dicembre/fisica 15 12 (la teoria cinetica del gas).md",
     "Appunti Z/fisica/novembre/fisica 27 11.md",
     "Appunti Z/fisica/Dicembre/fisica 01 12 ( onde ).md",
