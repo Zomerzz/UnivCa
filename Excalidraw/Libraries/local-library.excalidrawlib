@@ -4,6 +4,57 @@
   "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.29.2",
   "libraryItems": [
     {
+      "id": "ttxdFhVL5Nyrgzhtvdwim",
+      "status": "unpublished",
+      "elements": [
+        {
+          "id": "7WcRaMtDpNFkPVxy3HFTn",
+          "type": "line",
+          "x": -8131.613873882352,
+          "y": 13190.536459052208,
+          "width": 63.435457000001406,
+          "height": 0,
+          "angle": 0,
+          "strokeColor": "#1971c2",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "boM",
+          "roundness": null,
+          "seed": 1597854086,
+          "version": 297,
+          "versionNonce": 851787782,
+          "isDeleted": false,
+          "boundElements": null,
+          "updated": 1798908020623,
+          "created": 1798907996057,
+          "link": null,
+          "locked": false,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              63.435457000001406,
+              0
+            ]
+          ],
+          "startBinding": null,
+          "endBinding": null,
+          "startArrowhead": null,
+          "endArrowhead": null,
+          "polygon": false
+        }
+      ],
+      "created": 1798908054213
+    },
+    {
       "id": "dY919z-sVNRhujKqYKWMV",
       "status": "unpublished",
       "elements": [
@@ -218,7 +269,7 @@
           "version": 370,
           "versionNonce": 1609874345,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796572751904,
           "created": 1796572574213,
           "locked": false,
@@ -234,7 +285,8 @@
           "autoResize": true,
           "lineHeight": 1.25,
           "labelPosition": null,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "link": null
         },
         {
           "id": "iPCY8V4T",
@@ -303,11 +355,13 @@
           "version": 119,
           "versionNonce": 1192320649,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796572751904,
           "created": 1796572611883,
           "link": null,
-          "locked": false
+          "locked": false,
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "8XkeIIZrUA-5G75a6z24H",
@@ -339,7 +393,8 @@
           "created": 1796572620434,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "i8Kwj9neksQ7wFA-9W9R6",
@@ -371,7 +426,8 @@
           "created": 1796572623077,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "-sCzKO_0PNHuCyAINsBQ6",
@@ -403,7 +459,8 @@
           "created": 1796572626372,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "7T8xoYMi",
@@ -519,7 +576,8 @@
           "created": 1796572665484,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "VxFI88k8",
@@ -544,7 +602,7 @@
           "version": 294,
           "versionNonce": 669680615,
           "isDeleted": false,
-          "boundElements": null,
+          "boundElements": [],
           "updated": 1796572751904,
           "created": 1796572676153,
           "locked": false,
@@ -560,7 +618,8 @@
           "autoResize": true,
           "lineHeight": 1.25,
           "labelPosition": null,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "link": null
         },
         {
           "id": "v8OBKS8y",
@@ -601,7 +660,8 @@
           "autoResize": true,
           "lineHeight": 1.25,
           "labelPosition": null,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "link": null
         },
         {
           "id": "7-EB8AourMEh5IQakGXSO",
@@ -633,7 +693,8 @@
           "created": 1796572690974,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "UWR4AYiW",
@@ -707,7 +768,8 @@
           "created": 1796572716788,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         },
         {
           "id": "FYubkxlX",
@@ -781,7 +843,8 @@
           "created": 1796572729328,
           "link": null,
           "locked": false,
-          "hasTextLink": false
+          "hasTextLink": false,
+          "arc": null
         }
       ],
       "created": 1796572761806
