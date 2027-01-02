@@ -13,10 +13,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md"
+                "file": "Appunti Z/esercitazioni/ex jan 1.md"
               },
               "icon": "excalidraw-icon",
-              "title": "fisica 17 12 (Macchina termica)"
+              "title": "ex jan 1"
             }
           }
         ]
@@ -169,6 +169,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false,
+      "bases:Create new base": false,
       "handwriting-latex:Handwriting to LaTeX": false,
       "obisidian-note-linker:Note Linker": false,
       "command-palette:Apri riquadro comandi": false,
@@ -182,12 +185,14 @@
   },
   "active": "21b71e48c22b351b",
   "lastOpenFiles": [
+    "Appunti Z/esercitazioni/esercizi per casa 3 settimana (forze).md",
+    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "img/Pasted image 20270102172153.png",
     "img/Pasted image 20270102172040.png",
-    "Appunti Mike/1° Semestre/Fisica 1/CicloCarnot.html",
-    "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
     "img/Pasted image 20270102151459.png",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/CicloCarnot.html",
+    "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
     "img/Pasted image 20270101163949.png",
     "img/Pasted image 20270101144336.png",
     "img/Pasted image 20270101143621.png",
@@ -195,7 +200,6 @@
     "img/Pasted image 20261231185553.png",
     "img/Pasted image 20261231184735.png",
     "img/Pasted image 20261231183550.png",
-    "img/Pasted image 20261231182731.png",
     "Appunti Z/esercitazioni/ex jan 1.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
@@ -211,7 +215,6 @@
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
-    "Appunti Z/fisica/Dicembre/fisica 17 12 (Macchina termica).md",
     "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
     "Appunti Z/esercitazioni/Drawing 2026-12-29 11.42.12.excalidraw.md",
     "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
