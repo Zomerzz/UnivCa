@@ -30,21 +30,9 @@
               "icon": "excalidraw-icon",
               "title": "Teoria Cinetica dei Gas"
             }
-          },
-          {
-            "id": "3460ad1d1be9fd7c",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Entropia & Secondo Principio Termodinamica"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,7 +187,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 355,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,11 +203,14 @@
       "group-tabs:Recent tab groups": false
     }
   },
-  "active": "64e146aaef57af95",
+  "active": "38f4c57ea908ae9c",
   "lastOpenFiles": [
-    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
-    "img/Pasted image 20270102151459.png",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Teoria Cinetica dei Gas.md",
+    "Appunti Mike/1° Semestre/Fisica 1/Ciclo Di Carnot.md",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Entropia & Secondo Principio Termodinamica.md",
+    "Appunti Mike/1° Semestre/Fisica 1/CicloCarnot.html",
+    "Appunti Mike/1° Semestre/Fisica 1/TEORIA/LEZIONI/Untitled.md",
+    "img/Pasted image 20270102151459.png",
     "Appunti Z/esercitazioni/ex jan 1.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Termodinamica.md",
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA/Fluidi & FluidoDinamica.md",
@@ -249,8 +241,6 @@
     "Appunti Z/fisica/Dicembre/fisica 10 12.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).sync-conflict-20261212-182755-SVWW4ZQ.md",
     "Appunti Z/fisica/Dicembre/fisica 11 12 (termodinamica).md",
-    "Appunti Emanuel/Fisica/il suono onde sonore etc.md",
-    "Appunti Emanuel/Fisica/Calore termodinamica.sync-conflict-20261212-182750-WA6PAZY.md",
     "Appunti Mike/1° Semestre",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA/LEZIONI",
     "Appunti Mike/1° Semestre/Analisi 1/TEORIA",
@@ -259,7 +249,6 @@
     "Appunti Mike/1° Semestre/Fisica 1/TEORIA",
     "Appunti Mike/1° Semestre/Fisica 1/ESERCIZI",
     "Appunti Mike/1° Semestre/Fisica 1",
-    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI",
-    "Appunti Mike/1° Semestre/Analisi 1"
+    "Appunti Mike/1° Semestre/Analisi 1/ESERCIZI"
   ]
 }
