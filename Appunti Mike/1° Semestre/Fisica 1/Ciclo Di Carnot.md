@@ -1,0 +1,1 @@
+![[CicloCarnot.html]]
